@@ -1,0 +1,43 @@
+local WARLY = STRINGS.CHARACTERS.WARLY
+
+WARLY.DESCRIBE.CAC_CHICKEN =
+{
+    GENERIC = "My delicious, delicious friend!",
+    COOP = "I'll keep you around from now on.",
+}
+
+WARLY.DESCRIBE.CAC_CHICKENCOOP =
+{
+    GENERIC = "Ah! A reliable source of fresh ingredients.",
+    FULL = "Such wonderful ingredients await!",
+    BURNT = "A culinary tragedy!",
+}
+
+WARLY.DESCRIBE.CAC_CHICKENTROUGH =
+{
+    GENERIC = "One must feed the livestock properly.",
+    FUEL_HIGH = "A well-stocked trough!",
+    FUEL_MED = "Still sufficient.",
+    FUEL_LOW = "Running dangerously low.",
+    EMPTY = "Nothing left to serve.",
+    BURNT = "A most unfortunate loss.",
+}
+
+WARLY.DESCRIBE.CAC_CHICKEN_EGG = "Nature perfects food."
+WARLY.DESCRIBE.CAC_CHICKEN_EGG_LARGE = "The culinary possibilities are truly... enormous!"
+WARLY.DESCRIBE.CAC_CHICKEN_EGG_COOKED = "Could use a few different herbs..."
+
+WARLY.DESCRIBE.CAC_CHICKEN_EGG_LARGE_CRACKED =
+{
+    GENERIC = "Patience, it must finish hatching.",
+    HATCHING = "Ah! A fresh ingredient... I mean, companion!",
+}
+
+WARLY.DESCRIBE.CAC_CHICKENBURGER = "Ah! A rustic take on a classic concept."
+WARLY.DESCRIBE.CAC_CHICKENCROQUET = "A simple snack with chicken bits."
+WARLY.DESCRIBE.CAC_CHICKENEGGSOUP = "Ah! Comfort in its purest form."
+WARLY.DESCRIBE.CAC_CHICKENEGGSTEW = "Ah! Rustic, rich, and deeply satisfying."
+WARLY.DESCRIBE.CAC_CHICKENMAYONNAISE = "Wonder if I can use them as a base for tartar sauce..."
+WARLY.DESCRIBE.CAC_CHICKENNUGGETS = "A bit crude, but comforting."
+WARLY.DESCRIBE.CAC_CHICKENROTISSERIE = "Ah! Even roasting yields such succulent reward."
+WARLY.DESCRIBE.CAC_CHICKENWINGS = "Ah! Such a bold spice profile!"
