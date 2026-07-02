@@ -74,7 +74,7 @@ function ChickenWildBrain:OnStart()
 
         WhileNode(function() return self.inst.components.health.takingfiredamage end, "OnFire", Panic(self.inst)),
 
-        WhileNode(function() return GetTime() <= RUN_TIME_OUT end, "Attacked",
+        WhileNode(function() return self.inst.components.health:GetPercent() < 0.90 end, "LowHealth",
             RunAway(self.inst, "scarytoprey", SEE_PLAYER_DIST, STOP_RUN_DIST)),
 
         RunAway(self.inst, FindHunter, SEE_PLAYER_DIST, STOP_RUN_DIST),

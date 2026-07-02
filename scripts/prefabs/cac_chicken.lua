@@ -33,15 +33,13 @@ local sounds =
 SetSharedLootTable("cac_chicken",
 {
     { "drumstick",     1.00 },
-    { "drumstick",     0.50 },
     { "goose_feather", 1.00 },
-    { "goose_feather", 0.33 },
 })
 
 SetSharedLootTable("cac_chicken_coop",
 {
     { "drumstick",     1.00 },
-    { "drumstick",     1.00 },
+    { "drumstick",     0.50 },
     { "goose_feather", 1.00 },
     { "goose_feather", 0.50 },
 })
@@ -303,7 +301,7 @@ local function commonfn(bank, build, loottable)
 
     inst:AddComponent("inventory")
     inst:AddComponent("knownlocations")
-    inst:AddComponent("homeseeker")
+    -- inst:AddComponent("homeseeker")
 
     inst:AddComponent("inspectable")
     inst.components.inspectable.getstatus = GetStatus

@@ -68,6 +68,27 @@ local function fxfn()
     return inst
 end
 
+local function fx2fn()
+    local inst = CreateEntity()
+
+    inst.entity:AddTransform()
+    inst.entity:AddAnimState()
+    inst.entity:AddSoundEmitter()
+
+    inst.AnimState:SetBank("cac_chicken_eggs_large")
+    inst.AnimState:SetBuild("cac_chicken_eggs_large")
+    inst.AnimState:PlayAnimation("used_cracked")
+
+    inst:AddTag("FX")
+    inst:AddTag("NOCLICK")
+
+    inst.persists = false
+
+    inst:ListenForEvent("animover", inst.Remove)
+
+    return inst
+end
+
 local function slowfn()
     local inst = CreateEntity()
 
@@ -117,4 +138,5 @@ end
 
 return Prefab("cac_chicken_egg_fx", fxfn,     assets),
 Prefab("cac_chicken_egg_slow_fx",   slowfn,   assets),
-Prefab("cac_chicken_egg_impact_fx", impactfn, assets)
+Prefab("cac_chicken_egg_impact_fx", impactfn, assets),
+Prefab("cac_chicken_egg_crack_fx", impactfn, assets)

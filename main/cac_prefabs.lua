@@ -8,5 +8,6 @@ PrefabFiles =
     "cac_chicken_eggs",
     "cac_chicken_eggs_fx",
     "cac_chickencoop",
+    "cac_chickenspawner",
     "cac_chickentrough",
 }

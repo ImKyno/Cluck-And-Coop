@@ -293,7 +293,7 @@ local function SpawnEggCrackEffects(inst)
     fx1.SoundEmitter:PlaySound("cac_sounds/common/chickenegg/break") -- CUSTOM SOUND
     fx1.SoundEmitter:PlaySound("dontstarve/creatures/egg/egg_hatch_crack")
 
-    local fx2 = SpawnPrefab("cac_chicken_egg_impact_fx")
+    local fx2 = SpawnPrefab("cac_chicken_egg_crack_fx")
     fx2.Transform:SetPosition(x, y, z)
 end
 
@@ -421,7 +421,7 @@ end
 
 local function OnEaten(inst, eater)
     if eater.components.talker ~= nil then
-        eater.components.talker:Say(GetString(eater, "EAT_FOOD", "TALLBIRDEGG_CRACKED"))
+        eater.components.talker:Say(GetString(eater.prefab, "EAT_FOOD", "TALLBIRDEGG_CRACKED"))
     end
 end
 
@@ -629,6 +629,7 @@ local function chicken_egg_crackedfn()
 
     inst.AnimState:SetBank("cac_chicken_eggs_large")
     inst.AnimState:SetBuild("cac_chicken_eggs_large")
+    inst.AnimState:PlayAnimation("idle_happy", true)
     inst.AnimState:OverrideSymbol("egg1", "cac_chicken_eggs_large", "egg_cracked")
 
     inst:AddTag("meat")

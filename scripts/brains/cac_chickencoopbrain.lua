@@ -144,21 +144,21 @@ function ChickenCoopBrain:OnStart()
     {
         BrainCommon.PanicWhenScared(self.inst),
 
-        WhileNode(function() return self.inst.components.health.takingfiredamage end, "On Fire",
+        WhileNode(function() return self.inst.components.health.takingfiredamage end, "OnFire",
             Panic(self.inst)),
-        WhileNode(function() return IsHomeOnFire(self.inst) end, "On Fire",
+        WhileNode(function() return IsHomeOnFire(self.inst) end, "OnFire",
             Panic(self.inst)),
 
-        WhileNode(function() return not GetClockPhase("day") and ShouldGoHome(self.inst) end, "Is Bed Time",
-            DoAction(self.inst, GoHomeAction, "Go Home", true)),
-        WhileNode(function() return GetWorldSeason("winter", "wet", "humid") and ShouldGoHome(self.inst) end, "Is Winter",
-            DoAction(self.inst, GoHomeAction, "Go Home", true)),
+        WhileNode(function() return not GetClockPhase("day") and ShouldGoHome(self.inst) end, "IsBedTime",
+            DoAction(self.inst, GoHomeAction, "GoHome", true)),
+        WhileNode(function() return GetWorldSeason("winter", "wet", "humid") and ShouldGoHome(self.inst) end, "IsWinter",
+            DoAction(self.inst, GoHomeAction, "GoHome", true)),
 
-        WhileNode(function() return GetTime() <= RUN_TIME_OUT end, "Attacked",
+        WhileNode(function() return self.inst.components.health:GetPercent() < 0.90 end, "LowHealth",
             RunAway(self.inst, "scarytoprey", SEE_PLAYER_DIST, STOP_RUN_DIST)),
 
         RunAway(self.inst, FindHunter, SEE_PLAYER_DIST, STOP_RUN_DIST),
-        RunAway(self.inst, "On Fire", SEE_PLAYER_DIST, STOP_RUN_DIST),
+        RunAway(self.inst, "OnFire", SEE_PLAYER_DIST, STOP_RUN_DIST),
 
         DoAction(self.inst, FindFoodAction),
         Wander(self.inst, function() return self.inst.components.knownlocations:GetLocation("home") end, MAX_WANDER_DIST)
