@@ -41,3 +41,31 @@ WARLY.DESCRIBE.CAC_CHICKENMAYONNAISE = "Wonder if I can use them as a base for t
 WARLY.DESCRIBE.CAC_CHICKENNUGGETS = "A bit crude, but comforting."
 WARLY.DESCRIBE.CAC_CHICKENROTISSERIE = "Ah! Even roasting yields such succulent reward."
 WARLY.DESCRIBE.CAC_CHICKENWINGS = "Ah! Such a bold spice profile!"
+
+WARLY.DESCRIBE.FLOUR = "This surely can make great meals!"
+WARLY.DESCRIBE.LOAFBREAD = "This! I can use this to make many dishes!"
+WARLY.DESCRIBE.SPOTSPICE = "Spices, finally!"
+WARLY.DESCRIBE.SPOTSPRIG = "You'll be a nice spice!"
+WARLY.DESCRIBE.PEPPER = "Finally! I can make my famous hot sauce."
+WARLY.DESCRIBE.PEPPER_COOKED = "The roasting really brings out the flavors."
+WARLY.DESCRIBE.WHEAT = "Could use this to make flour."
+WARLY.DESCRIBE.WHEAT_COOKED = "Toasted."
+
+WARLY.DESCRIBE.DUG_WHEATPLANT = "Needs to be replanted with care."
+WARLY.DESCRIBE.WHEATPLANT =
+{
+    GENERIC = "A common ingredient for success around here.",
+    PICKED = "Patience refines flavor.",
+    BARREN = "A cruel climate.",
+    BURNING = "Mon dieu! Such loss!",
+}
+
+WARLY.DESCRIBE.DUG_SPOTBUSH = "It deserves a good place to grow."
+WARLY.DESCRIBE.SPOTBUSH =
+{
+    GENERIC = "Oh! A spice maker shrub.",
+    PICKED = "It will recover with time.",
+    BURNING = "Mon dieu! A loss!",
+}
+
+WARLY.DESCRIBE.MEALGRINDER = "Magnifique! A machine for grinding!"

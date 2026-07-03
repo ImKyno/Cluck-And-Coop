@@ -145,6 +145,22 @@ local function OnHitWaterCracked(inst)
     inst.AnimState:PlayAnimation("idle_water", true)
 end
 
+-- Throwable thingamobob.
+local function OnEquip(inst, owner)
+    local style = inst._eggstyle or 1
+    local symbol = "cac_swap_chicken_eggs_large"..style
+
+    owner.AnimState:OverrideSymbol("swap_object", "cac_swap_chicken_eggs_large", symbol)
+
+    owner.AnimState:Show("ARM_carry")
+    owner.AnimState:Hide("ARM_normal")
+end
+
+local function OnUnequip(inst, owner)
+    owner.AnimState:Hide("ARM_carry")
+    owner.AnimState:Show("ARM_normal")
+end
+
 local function ShouldNotAggro(attacker, target)
     local targets_target = target.components.combat ~= nil and target.components.combat.target or nil
 
@@ -155,12 +171,12 @@ local function ShouldNotAggro(attacker, target)
 end
 
 local function SetDebuffs(target, fx, numstacks)
-    local speed    = TUNING.CAC_CHICKEN_EGG_GIANT_SLOW ^ numstacks
-    local damage   = TUNING.CAC_CHICKEN_EGG_GIANT_DAMAGEMOD ^ numstacks
-    local duration = TUNING.CAC_CHICKEN_EGG_GIANT_DURATION ^ numstacks
+    local speed    = TUNING.CAC_CHICKEN_EGG_GIANT_SLOW * numstacks
+    local damage   = TUNING.CAC_CHICKEN_EGG_GIANT_DAMAGEMOD * numstacks
+    local duration = TUNING.CAC_CHICKEN_EGG_GIANT_DURATION * numstacks
 
     if target.components.locomotor ~= nil then
-        target.components.locomotor:AddSpeedModifier_Mult("cac_chickeneggbuff", speed, duration)
+        target.components.locomotor:AddSpeedModifier_Mult("cac_chickeneggbuff", speed)
 
         if TUNING.CAC_DEBUG_MODE then
             local target_speed_mod = target.components.locomotor:GetSpeedMultiplier()
@@ -210,79 +226,33 @@ local function DoRefresh(target, data)
     end
 end
 
-local function DoExplode(inst, thrower, target, no_hit_tags, damage, ismaintarget)
-    local bx, by, bz = inst.Transform:GetWorldPosition()
-
-    -- Find anything nearby that we might want to interact with.
-    local entities = TheSim:FindEntities(bx, by, bz, TUNING.CAC_CHICKEN_EGG_GIANT_ATTACK_AOE * 1.5, EGG_MUSTHAVE_TAGS, no_hit_tags)
-
-    local hit_a_target = false
-
-    for i, v in ipairs(entities) do
-        if v:IsValid() and v.entity:IsVisible() and inst.components.combat:CanTarget(v) then
-            hit_a_target = true
-
-            if thrower ~= nil and v.components.combat.target == nil then
-                v.components.combat:GetAttacked(thrower, damage, inst)
-            else
-                inst.components.combat:DoAttack(v)
-            end
-
-            if v.components.locomotor ~= nil then
-                local data = v._slow
-                local shouldrefresh
-
-                if data == nil then
-                    data = { tasks = {}, fx = SpawnPrefab("cac_chicken_egg_slow_fx") }
-                    data.fx.entity:SetParent(v.entity)
-                    data.fx:StartFX(v, not ismaintarget and math.random() * 0.3 or nil)
-
-                    v._slow = data
-
-                    shouldrefresh = true
-                elseif #data.tasks < TUNING.CAC_CHICKEN_EGG_GIANT_STACK then
-                    shouldrefresh = true
-                else
-                    table.remove(data.tasks, 1):Cancel()
-                end
-
-                table.insert(data.tasks, v:DoTaskInTime(TUNING.CAC_CHICKEN_EGG_GIANT_DURATION, DoRefresh, data))
-
-                if shouldrefresh then
-                    SetDebuffs(v, data.fx, #data.tasks)
-                end
-
-                if not (ismaintarget or ShouldNotAggro(attacker, v)) and v.components.combat
-                and v.components.combat:CanBeAttacked() then
-                    v:PushEvent("attacked", { attacker = attacker, damage = 0, weapon = inst })
-                end
-            end
-        end
+local function ApplyDebuff(target, ismaintarget)
+    if target == nil or not target:IsValid() then
+        return
     end
-end
 
-local function OnEquip(inst, owner)
-    local style = inst._eggstyle or 1
-    local symbol = "cac_swap_chicken_eggs_large"..style
+    local data = target._slow
+    local shouldrefresh
 
-    owner.AnimState:OverrideSymbol("swap_object", "cac_swap_chicken_eggs_large", symbol)
+    if data == nil then
+        data = { tasks = {}, fx = SpawnPrefab("cac_chicken_egg_slow_fx") }
 
-    owner.AnimState:Show("ARM_carry")
-    owner.AnimState:Hide("ARM_normal")
-end
+        data.fx.entity:SetParent(target.entity)
+        data.fx:StartFX(target, not ismaintarget and math.random() * 0.3 or nil)
 
-local function OnUnequip(inst, owner)
-    owner.AnimState:Hide("ARM_carry")
-    owner.AnimState:Show("ARM_normal")
-end
+        target._slow = data
+        shouldrefresh = true
+    elseif #data.tasks < TUNING.CAC_CHICKEN_EGG_GIANT_STACK then
+        shouldrefresh = true
+    else
+        table.remove(data.tasks, 1):Cancel()
+    end
 
-local function SetThrownPhysics(inst)
-    inst.Physics:SetMass(1)
-    inst.Physics:SetFriction(0)
-    inst.Physics:SetDamping(0)
-    inst.Physics:SetCollisionGroup(COLLISION.CHARACTERS)
-    inst.Physics:SetCollisionMask(COLLISION.GROUND, COLLISION.OBSTACLES, COLLISION.ITEMS)
-    inst.Physics:SetCapsule(0.2, 0.2)
+    table.insert(data.tasks, target:DoTaskInTime(TUNING.CAC_CHICKEN_EGG_GIANT_DURATION, DoRefresh, data))
+
+    if shouldrefresh then
+        SetDebuffs(target, data.fx, #data.tasks)
+    end
 end
 
 local function SpawnEggCrackEffects(inst)
@@ -297,10 +267,7 @@ local function SpawnEggCrackEffects(inst)
     fx2.Transform:SetPosition(x, y, z)
 end
 
-local function OnInventoryThrown(inst)
-    inst:AddTag("NOCLICK")
-    inst.persists = false
-
+local function OnThrown(inst, data)
     inst.AnimState:PlayAnimation("spin_loop", true)
 
     if inst._eggstyle == nil then
@@ -308,59 +275,15 @@ local function OnInventoryThrown(inst)
     end
 
     inst.AnimState:OverrideSymbol("egg1", "cac_chicken_eggs_large", "egg"..inst._eggstyle)
-
-    SetThrownPhysics(inst)
-end
-
-local function OnInventoryHit(inst, attacker, target)
-    local x, y, z = inst.Transform:GetWorldPosition()
-
-    if inst:GetIsOnWater(x, y, z) then
-        SpawnPrefab("splash_water").Transform:SetPosition(x, y, z)
-    end
-
-    SpawnEggCrackEffects(inst)
-
-    DoExplode(inst, attacker, target, NO_TAGS_PLAYER, TUNING.CAC_CHICKEN_EGG_GIANT_DAMAGE, true)
-
-    inst:Remove()
-end
-
-local function ReticuleTargetFn()
-    local ground = GetWorld().Map
-    local pos = Vector3()
-
-    -- Attack range is 8, leave room for error.
-    -- Min range was chosen to not hit yourself. (2 is the hit range).
-    for r = 6.5, 3.5, -.25 do
-        pos.x, pos.y, pos.z = pos(GetPlayer().entity:LocalToWorldSpace(r, 0, 0))
-
-        if ground:IsPassableAtPoint(pos:Get()) then
-            return pos
-        end
-    end
-
-    return pos
-end
-
-local function KeepTargetFn(inst)
-    return false
-end
-
-local function OnThrown(inst)
     inst.AnimState:PlayAnimation("spin_loop", true)
 end
 
 local function OnHit(inst, attacker, target)
-    local x, y, z = inst.Transform:GetWorldPosition()
+    inst.AnimState:SetOrientation(ANIM_ORIENTATION.Default)
+    inst.AnimState:PlayAnimation("idle")
 
-    if not IsPointCloseToWaterOrImpassable(x, y, z) then
-        SpawnPrefab("splash_water").Transform:SetPosition(x, y, z)
-    end
-
+    ApplyDebuff(target, true)
     SpawnEggCrackEffects(inst)
-
-    DoExplode(inst, attacker, target, NO_TAGS_CHICKENEGG, TUNING.CAC_CHICKEN_EGG_GIANT_DAMAGE, true)
 
     inst:Remove()
 end
@@ -474,8 +397,6 @@ local function chicken_eggfn()
 
     inst:AddTag("meat")
     inst:AddTag("cookable")
-    inst:AddTag("catfood")
-    inst:AddTag("eggfood")
     inst:AddTag("chicken_egg")
 
     inst._eggstyle = nil
@@ -537,18 +458,10 @@ local function chicken_egg_giantfn()
     inst.AnimState:SetBuild("cac_chicken_eggs_large")
 
     inst:AddTag("meat")
-    inst:AddTag("cookable")
-    inst:AddTag("catfood")
-    inst:AddTag("chicken_egg")
-    inst:AddTag("weapon")
-    inst:AddTag("noattack")
+    inst:AddTag("thrown")
     inst:AddTag("projectile")
-    inst:AddTag("eggfood")
-    inst:AddTag("complexprojectile")
-
-    inst:AddComponent("reticule")
-    inst.components.reticule.targetfn = ReticuleTargetFn
-    inst.components.reticule.ease = true
+    inst:AddTag("cookable")
+    inst:AddTag("chicken_egg")
 
     inst._eggstyle = nil
 
@@ -579,21 +492,15 @@ local function chicken_egg_giantfn()
     inst.components.inventoryitem:SetOnDroppedFn(OnDropped)
     inst.components.inventoryitem.nosink = true
 
-    inst:AddComponent("complexprojectile")
-    inst.components.complexprojectile:SetHorizontalSpeed(15)
-    inst.components.complexprojectile:SetGravity(-35)
-    inst.components.complexprojectile:SetLaunchOffset(Vector3(.25, 1, 0))
-    inst.components.complexprojectile:SetOnLaunch(OnInventoryThrown)
-    inst.components.complexprojectile:SetOnHit(OnInventoryHit)
-
     inst:AddComponent("weapon")
+    inst.components.weapon.projectilelaunchsymbol = "swap_object"
     inst.components.weapon:SetDamage(TUNING.CAC_CHICKEN_EGG_GIANT_DAMAGE)
     inst.components.weapon:SetRange(8, 10)
 
-    inst:AddComponent("combat")
-    inst.components.combat:SetDefaultDamage(TUNING.CAC_CHICKEN_EGG_GIANT_DAMAGE)
-    inst.components.combat:SetRange(TUNING.CAC_CHICKEN_EGG_GIANT_ATTACK_AOE)
-    inst.components.combat:SetKeepTargetFunction(KeepTargetFn)
+    inst:AddComponent("projectile")
+    inst.components.projectile:SetSpeed(TUNING.CAC_CHICKEN_EGG_GIANT_SPEED)
+    inst.components.projectile:SetOnHitFn(OnHit)
+    inst.components.projectile:SetHoming(true)
 
     inst:AddComponent("hatchableegg")
     inst.components.hatchableegg:SetHeatTypes(true, false)
@@ -610,6 +517,7 @@ local function chicken_egg_giantfn()
     inst.OnLoad = OnLoadLarge
     inst.OnLoadPostPass = OnLoadPostPass
 
+    inst:ListenForEvent("onthrown", OnThrown)
     inst:ListenForEvent("ondropped", RefreshLargeEggs)
     inst:ListenForEvent("onputininventory", RefreshLargeEggs)
 
@@ -634,8 +542,6 @@ local function chicken_egg_crackedfn()
 
     inst:AddTag("meat")
     inst:AddTag("cookable")
-    inst:AddTag("catfood")
-    inst:AddTag("eggfood")
     inst:AddTag("chicken_egg")
     inst:AddTag("donotautopick")
 
@@ -694,7 +600,6 @@ local function chicken_egg_cookedfn()
     inst.AnimState:PlayAnimation("cooked")
 
     inst:AddTag("meat")
-    inst:AddTag("eggfood")
     inst:AddTag("chicken_egg")
 
     inst:AddComponent("bait")
@@ -727,48 +632,7 @@ local function chicken_egg_cookedfn()
     return inst
 end
 
-local function projectilefn()
-    local inst = CreateEntity()
-
-    inst.entity:AddTransform()
-    inst.entity:AddAnimState()
-    inst.entity:AddSoundEmitter()
-    inst.entity:AddPhysics()
-
-    inst.Physics:SetDontRemoveOnSleep(true)
-
-    inst.AnimState:SetBank("cac_chicken_eggs_large")
-    inst.AnimState:SetBuild("cac_chicken_eggs_large")
-    inst.AnimState:PlayAnimation("idle")
-
-    inst:AddTag("NOCLICK")
-    inst:AddTag("notarget")
-    inst:AddTag("noattack")
-    inst:AddTag("projectile")
-    inst:AddTag("complexprojectile")
-
-    inst:SetPrefabNameOverride("CAC_CHICKEN_EGG_LARGE")
-
-    inst.persists = false
-    inst._eggstyle = nil
-
-    inst:AddComponent("complexprojectile")
-    inst.components.complexprojectile:SetHorizontalSpeed(25)
-    inst.components.complexprojectile:SetGravity(-90)
-    inst.components.complexprojectile:SetLaunchOffset(PROJECTILE_LAUNCH_OFFSET)
-    inst.components.complexprojectile:SetOnLaunch(OnThrown)
-    inst.components.complexprojectile:SetOnHit(OnHit)
-
-    inst:AddComponent("combat")
-    inst.components.combat:SetDefaultDamage(TUNING.CAC_CHICKEN_EGG_GIANT_DAMAGE)
-    inst.components.combat:SetRange(TUNING.CAC_CHICKEN_EGG_GIANT_ATTACK_AOE)
-    inst.components.combat:SetKeepTargetFunction(KeepTargetFn)
-
-    return inst
-end
-
-return Prefab("cac_chicken_egg",           chicken_eggfn,         assets,            prefabs),
-Prefab("cac_chicken_egg_large",            chicken_egg_giantfn,   assets,            prefabs),
-Prefab("cac_chicken_egg_large_cracked",    chicken_egg_crackedfn, assets,            prefabs),
-Prefab("cac_chicken_egg_cooked",           chicken_egg_cookedfn,  assets,            prefabs),
-Prefab("cac_chicken_egg_large_projectile", projectilefn,          projectile_assets, projectile_prefabs)
+return Prefab("cac_chicken_egg",        chicken_eggfn,         assets, prefabs),
+Prefab("cac_chicken_egg_large",         chicken_egg_giantfn,   assets, prefabs),
+Prefab("cac_chicken_egg_large_cracked", chicken_egg_crackedfn, assets, prefabs),
+Prefab("cac_chicken_egg_cooked",        chicken_egg_cookedfn,  assets, prefabs)

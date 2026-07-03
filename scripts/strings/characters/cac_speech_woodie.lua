@@ -41,3 +41,31 @@ WOODIE.DESCRIBE.CAC_CHICKENMAYONNAISE = "It's tasteful and creamy."
 WOODIE.DESCRIBE.CAC_CHICKENNUGGETS = "Good snack, eh?"
 WOODIE.DESCRIBE.CAC_CHICKENROTISSERIE = "Smells like a Sunday supper, eh?"
 WOODIE.DESCRIBE.CAC_CHICKENWINGS = "These got a real kick to 'em!"
+
+WOODIE.DESCRIBE.FLOUR = "It's for breads, eh?"
+WOODIE.DESCRIBE.LOAFBREAD = "A loaf, eh?"
+WOODIE.DESCRIBE.SPOTSPICE = "You only need a pinch to get the flavour."
+WOODIE.DESCRIBE.SPOTSPRIG = "It makes my fingers smell like pepper."
+WOODIE.DESCRIBE.PEPPER = "Funny looking vegetable."
+WOODIE.DESCRIBE.PEPPER_COOKED = "Pretty tiny but it packs a punch, eh?"
+WOODIE.DESCRIBE.WHEAT = "Such a fancy shade of gold."
+WOODIE.DESCRIBE.WHEAT_COOKED = "At least it's edible."
+
+WOODIE.DESCRIBE.DUG_WHEATPLANT = "Best plant it somewhere else."
+WOODIE.DESCRIBE.WHEATPLANT =
+{
+    GENERIC = "Looks harvestable, eh?",
+    PICKED = "Needs more time.",
+    BARREN = "Dry as a bone.",
+    BURNING = "Looks like kindling.",
+}
+
+WOODIE.DESCRIBE.DUG_SPOTBUSH = "Gotta plant it again."
+WOODIE.DESCRIBE.SPOTBUSH =
+{
+    GENERIC = "Looks real flavourful.",
+    PICKED = "Needs some time.",
+    BURNING = "That's not good.",
+}
+
+WOODIE.DESCRIBE.MEALGRINDER = "I just gotta grind and bear it."

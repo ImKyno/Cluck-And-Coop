@@ -41,3 +41,31 @@ WALANI.DESCRIBE.CAC_CHICKENMAYONNAISE = "It's good, but needs something to come 
 WALANI.DESCRIBE.CAC_CHICKENNUGGETS = "Quick, easy, gets the job done."
 WALANI.DESCRIBE.CAC_CHICKENROTISSERIE = "Slow turn, steady cook. I respect that."
 WALANI.DESCRIBE.CAC_CHICKENWINGS = "Now that wakes you up."
+
+WALANI.DESCRIBE.FLOUR = "Hmm, this can be useful for making meals."
+WALANI.DESCRIBE.LOAFBREAD = "A classic, don't you think?"
+WALANI.DESCRIBE.SPOTSPICE = "That should add some kick."
+WALANI.DESCRIBE.SPOTSPRIG = "Tastes sorta like... pepper?"
+WALANI.DESCRIBE.PEPPER = "They really got a kick to 'em."
+WALANI.DESCRIBE.PEPPER_COOKED = "Just the smell is making me cry."
+WALANI.DESCRIBE.WHEAT =  "I go against the grain whenever possible. Ha!"
+WALANI.DESCRIBE.WHEAT_COOKED = "Bleh, not much flavor on its own."
+
+WALANI.DESCRIBE.DUG_WHEATPLANT = "Ready for replanting."
+WALANI.DESCRIBE.WHEATPLANT =
+{
+    GENERIC = "Could be useful.",
+    PICKED = "Needs time to bounce back.",
+    BARREN = "Too dry to work.",
+    BURNING = "Well, that's ruined.",
+}
+
+WALANI.DESCRIBE.DUG_SPOTBUSH = "Needs a proper place to rest."
+WALANI.DESCRIBE.SPOTBUSH =
+{
+    GENERIC = "Yeah, I could probably eat that.",
+    PICKED = "Needs time to bounce back.",
+    BURNING = "Well, that's ruined.",
+}
+
+WALANI.DESCRIBE.MEALGRINDER = "Ugh. This requires so much effort."

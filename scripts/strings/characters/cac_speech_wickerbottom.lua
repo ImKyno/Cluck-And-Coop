@@ -41,3 +41,31 @@ WICKERBOTTOM.DESCRIBE.CAC_CHICKENMAYONNAISE = "A cream made out of eggs and dijo
 WICKERBOTTOM.DESCRIBE.CAC_CHICKENNUGGETS = "An excessively processed poultry product."
 WICKERBOTTOM.DESCRIBE.CAC_CHICKENROTISSERIE = "A most efficient method of roasting poultry."
 WICKERBOTTOM.DESCRIBE.CAC_CHICKENWINGS = "Capsaicin-rich avian appendages."
+
+WICKERBOTTOM.DESCRIBE.FLOUR = "I could make some foods with it."
+WICKERBOTTOM.DESCRIBE.LOAFBREAD = "I could turn this into something good."
+WICKERBOTTOM.DESCRIBE.SPOTSPICE = "Processed and ready for cooking."
+WICKERBOTTOM.DESCRIBE.SPOTSPRIG = "It passes the universal edibility test."
+WICKERBOTTOM.DESCRIBE.PEPPER = "Of the genus Capsicum, if I'm not mistaken."
+WICKERBOTTOM.DESCRIBE.PEPPER_COOKED = "I must be careful to not rub my eyes."
+WICKERBOTTOM.DESCRIBE.WHEAT = "Fresh Triticum aestivum."
+WICKERBOTTOM.DESCRIBE.WHEAT_COOKED = "Cooked Triticum aestivum."
+
+WICKERBOTTOM.DESCRIBE.DUG_WHEATPLANT = "It would benefit from proper cultivation."
+WICKERBOTTOM.DESCRIBE.WHEATPLANT =
+{
+    GENERIC = "A cluster graminoid stalks.",
+    PICKED = "It will regenerate naturally.",
+    BARREN = "The soil conditions are unsuitable.",
+    BURNING = "Such waste of a valuable resource!",
+}
+
+WICKERBOTTOM.DESCRIBE.DUG_SPOTBUSH = "It should be replanted promptly."
+WICKERBOTTOM.DESCRIBE.SPOTBUSH =
+{
+    GENERIC = "I am not familiar with this species of plant.",
+    PICKED = "It will regenerate in time.",
+    BURNING = "Such carelessness!",
+}
+
+WICKERBOTTOM.DESCRIBE.MEALGRINDER = "For mechanically powdering the ingredients."

@@ -35,9 +35,37 @@ WOODLEGS.DESCRIBE.CAC_CHICKEN_EGG_LARGE_CRACKED =
 
 WOODLEGS.DESCRIBE.CAC_CHICKENBURGER = "A hearty bite."
 WOODLEGS.DESCRIBE.CAC_CHICKENCROQUET = "Crunchy morsels."
-WOODLEGS.DESCRIBE.CAC_CHICKENEGGSOUP = "Warms an old pirate's bones."
+WOODLEGS.DESCRIBE.CAC_CHICKENEGGSOUP = "Warms an old sailor's bones."
 WOODLEGS.DESCRIBE.CAC_CHICKENEGGSTEW = "Fit fer a long voyage."
 WOODLEGS.DESCRIBE.CAC_CHICKENMAYONNAISE = "Cream o' seas!"
 WOODLEGS.DESCRIBE.CAC_CHICKENNUGGETS = "Tiny treasures!"
 WOODLEGS.DESCRIBE.CAC_CHICKENROTISSERIE = "Aye, roasted!"
 WOODLEGS.DESCRIBE.CAC_CHICKENWINGS = "No flyin' left."
+
+WOODLEGS.DESCRIBE.FLOUR = "Powder fit fer bakin', matey."
+WOODLEGS.DESCRIBE.LOAFBREAD = "Now that's a hearty loaf!"
+WOODLEGS.DESCRIBE.SPOTSPICE = "A pinch o' this livens any grub."
+WOODLEGS.DESCRIBE.SPOTSPRIG = "A tasty little sprig."
+WOODLEGS.DESCRIBE.PEPPER = "That'll put fire in yer belly!"
+WOODLEGS.DESCRIBE.PEPPER_COOKED = "Still packs a mighty kick."
+WOODLEGS.DESCRIBE.WHEAT = "Good grain fer the galley."
+WOODLEGS.DESCRIBE.WHEAT_COOKED = "Not much fer a sailor's appetite."
+
+WOODLEGS.DESCRIBE.DUG_WHEATPLANT = "Ready fer a new patch o' dirt."
+WOODLEGS.DESCRIBE.WHEATPLANT =
+{
+    GENERIC = "Grow, ye lazy stalk!",
+    PICKED = "Picked clean.",
+    BARREN = "Ain't got nothin' left.",
+    BURNING = "Blimey! Me harvest!",
+}
+
+WOODLEGS.DESCRIBE.DUG_SPOTBUSH = "I'll plant ye elsewhere."
+WOODLEGS.DESCRIBE.SPOTBUSH =
+{
+    GENERIC = "Plenty o' tasty sprigs.",
+    PICKED = "Stripped bare.",
+    BURNING = "She's ablaze!",
+}
+
+WOODLEGS.DESCRIBE.MEALGRINDER = "Turns grain into bakin' powder."

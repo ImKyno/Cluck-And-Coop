@@ -41,3 +41,31 @@ WENDY.DESCRIBE.CAC_CHICKENMAYONNAISE = "Poor eggs, they had no choice."
 WENDY.DESCRIBE.CAC_CHICKENNUGGETS = "Even the chicken was broken into pieces."
 WENDY.DESCRIBE.CAC_CHICKENROTISSERIE = "Turning endlessly, as all things do."
 WENDY.DESCRIBE.CAC_CHICKENWINGS = "Pain, even in flavor."
+
+WENDY.DESCRIBE.FLOUR = "Flour, flour, flour... floor."
+WENDY.DESCRIBE.LOAFBREAD = "You can't do much alone."
+WENDY.DESCRIBE.SPOTSPICE = "Just a dash."
+WENDY.DESCRIBE.SPOTSPRIG = "We ripped it from its home on the shrub."
+WENDY.DESCRIBE.PEPPER = "It looks so tiny and insignificant."
+WENDY.DESCRIBE.PEPPER_COOKED = "What can this tiny plant possibly do to fill my empty life?"
+WENDY.DESCRIBE.WHEAT = "We can grind it down into flour."
+WENDY.DESCRIBE.WHEAT_COOKED = "Toasted grains."
+
+WENDY.DESCRIBE.DUG_WHEATPLANT = "Displaced, yet hopeful."
+WENDY.DESCRIBE.WHEATPLANT =
+{
+    GENERIC = "A better version of grass.",
+    PICKED = "It offers nothing now.",
+    BARREN = "Life retreats from it.",
+    BURNING = "Its end is swift.",
+}
+
+WENDY.DESCRIBE.DUG_SPOTBUSH = "Displaced, but not gone."
+WENDY.DESCRIBE.SPOTBUSH =
+{
+    GENERIC = "I suppose it could be edible.",
+    PICKED = "It has nothing more to give.",
+    BURNING = "Its end is swift.",
+}
+
+WENDY.DESCRIBE.MEALGRINDER = "I am ground down the mealing stone of life."

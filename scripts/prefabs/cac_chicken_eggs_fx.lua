@@ -32,7 +32,7 @@ local function SetFXLevel(inst, level)
 
         if not inst._inittask then
             inst.AnimState:PlayAnimation(AnimName(inst, "loop"), true)
-            inst.AnimState:SetFrame(math.random(inst.AnimState:GetCurrentAnimationLength()) - 1)
+            inst.AnimState:SetTime(math.random(inst.AnimState:GetCurrentAnimationLength()) - 1)
         end
     end
 end
@@ -121,7 +121,7 @@ local function impactfn()
     inst.entity:AddTransform()
     inst.entity:AddAnimState()
 
-    inst.AnimState:SetScale(.4, .4, .4)
+    inst.Transform:SetScale(.4, .4, .4)
 
     inst.AnimState:SetBank("cac_chicken_egg_impact_fx")
     inst.AnimState:SetBuild("cac_chicken_egg_impact_fx")

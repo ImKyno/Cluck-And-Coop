@@ -41,3 +41,31 @@ WATHGRITHR.DESCRIBE.CAC_CHICKENMAYONNAISE = "That's no food for a true warrior!"
 WATHGRITHR.DESCRIBE.CAC_CHICKENNUGGETS = "The flesh is dishonorably shaped!"
 WATHGRITHR.DESCRIBE.CAC_CHICKENROTISSERIE = "A worthy roast, fit for a warrior's feast."
 WATHGRITHR.DESCRIBE.CAC_CHICKENWINGS = "Fiery wings fit for a warrior!"
+
+WATHGRITHR.DESCRIBE.FLOUR = "Not meat!"
+WATHGRITHR.DESCRIBE.LOAFBREAD = "Aha. This isn't a proper food for a warrior like me!"
+WATHGRITHR.DESCRIBE.SPOTSPICE = "It contains the flavoring!"
+WATHGRITHR.DESCRIBE.SPOTSPRIG = "'Tis a flavoring sprig."
+WATHGRITHR.DESCRIBE.PEPPER = "Its mere presence offends me."
+WATHGRITHR.DESCRIBE.PEPPER_COOKED = "It is not worth of my consumption."
+WATHGRITHR.DESCRIBE.WHEAT = "O, glorious wheat!"
+WATHGRITHR.DESCRIBE.WHEAT_COOKED = "Not proper food for a true warrior!"
+
+WATHGRITHR.DESCRIBE.DUG_WHEATPLANT = "Better plant it already!"
+WATHGRITHR.DESCRIBE.WHEATPLANT =
+{
+    GENERIC = "That could be useful.",
+    PICKED = "Its bounty sleeps!",
+    BARREN = "It withers in weakness!",
+    BURNING = "Slain by flames!",
+}
+
+WATHGRITHR.DESCRIBE.DUG_SPOTBUSH = "Needs proper planting."
+WATHGRITHR.DESCRIBE.SPOTBUSH =
+{
+    GENERIC = "Spice for the fanciest of foods.",
+    PICKED = "Its bounty sleeps!",
+    BURNING = "Slain by flames!",
+}
+
+WATHGRITHR.DESCRIBE.MEALGRINDER = "A weapon for wheat!"

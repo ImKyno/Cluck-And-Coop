@@ -41,3 +41,31 @@ WOLFGANG.DESCRIBE.CAC_CHICKENMAYONNAISE = "Is tasty!"
 WOLFGANG.DESCRIBE.CAC_CHICKENNUGGETS = "Tiny chicken pieces make Wolfgang slightly strong."
 WOLFGANG.DESCRIBE.CAC_CHICKENROTISSERIE = "Spinning chicken make Wolfgang very hungry!"
 WOLFGANG.DESCRIBE.CAC_CHICKENWINGS = "Spicy wings make Wolfgang VERY STRONG!"
+
+WOLFGANG.DESCRIBE.FLOUR = "Is not proper food!"
+WOLFGANG.DESCRIBE.LOAFBREAD = "Is bread."
+WOLFGANG.DESCRIBE.SPOTSPICE = "Wolfgang will cook delicious things."
+WOLFGANG.DESCRIBE.SPOTSPRIG = "Is nice little garnish."
+WOLFGANG.DESCRIBE.PEPPER = "Hehe! Is little tiny vegetable."
+WOLFGANG.DESCRIBE.PEPPER_COOKED = "Teeny vegetables smashes Wolfgang's tastebuds."
+WOLFGANG.DESCRIBE.WHEAT = "Flour! Wolfgang will grind with bare hands!"
+WOLFGANG.DESCRIBE.WHEAT_COOKED = "Yammy!"
+
+WOLFGANG.DESCRIBE.DUG_WHEATPLANT = "Plant needs ground!"
+WOLFGANG.DESCRIBE.WHEATPLANT =
+{
+    GENERIC = "Tall food grass!",
+    PICKED = "Food gone for now.",
+    BARREN = "Plant is weak.",
+    BURNING = "Fire eats grain!",
+}
+
+WOLFGANG.DESCRIBE.DUG_SPOTBUSH = "Little plant needs dirt."
+WOLFGANG.DESCRIBE.SPOTBUSH =
+{
+    GENERIC = "Is little shrub for eating.",
+    PICKED = "Bush empty.",
+    BURNING = "Fire eats bush!",
+}
+
+WOLFGANG.DESCRIBE.MEALGRINDER = "I must grind grain for bread!"

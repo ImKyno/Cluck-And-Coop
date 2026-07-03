@@ -34,7 +34,7 @@ function GetClockPhase(clockphase)
     return false
 end
 
-local WORLD_SEASONS = 
+local WORLD_SEASONS =
 {
     -- Vanilla.
     autumn    = "IsAutumn",
@@ -118,4 +118,43 @@ function SpawnLootForPicker(prefab, amount, picker, pos, inst)
             end
         end
     end
+end
+
+function DeployPlantableNormal(inst, pt)
+    local tiletype = GetGroundTypeAtPosition(pt)
+    local ground_OK = tiletype ~= GROUND.ROCKY and tiletype ~= GROUND.ROAD and tiletype ~= GROUND.IMPASSABLE
+    and tiletype ~= GROUND.INTERIOR and tiletype ~= GROUND.UNDERROCK and tiletype ~= GROUND.WOODFLOOR
+    and tiletype ~= GROUND.MAGMAFIELD and tiletype ~= GROUND.CARPET and tiletype ~= GROUND.CHECKER
+    and tiletype ~= GROUND.ASH and tiletype ~= GROUND.VOLCANO and tiletype ~= GROUND.VOLCANO_ROCK
+    and tiletype ~= GROUND.BRICK_GLOW and tiletype < GROUND.UNDERGROUND
+
+    local ground = GetWorld()
+
+    if ground.Map:IsWater(tiletype) then
+        ground_OK = false
+    end
+
+    if ground_OK then
+        local ents = TheSim:FindEntities(pt.x, pt.y, pt.z, 4, nil, { "player", "NOBLOCK", "FX" })
+        local min_spacing = inst.components.deployable.min_spacing or 2
+
+        for k, v in pairs(ents) do
+            if v ~= inst and v:IsValid() and v.entity:IsVisible() and not v.components.placer and v.parent == nil then
+                if distsq(Vector3(v.Transform:GetWorldPosition()), pt) < min_spacing * min_spacing then
+                    return false
+                end
+            end
+        end
+
+        return true
+    end
+
+    return false
+end
+
+function DeployPlantableNoBeach(inst, pt)
+    local tiletype = GetGroundTypeAtPosition(pt)
+    local ground_OK = tiletype ~= GROUND.BEACH
+
+    return ground_OK and DeployPlantableNormal(inst, pt)
 end

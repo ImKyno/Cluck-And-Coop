@@ -26,7 +26,7 @@ local function AddRecipe(name, ingredients, tab, tech, game_type, placer, min_sp
     return recipe
 end
 
-AddRecipe("cac_chickentrough", {Ingredient("seeds", 3), Ingredient("rope", 3), Ingredient("boards", 3)},
+AddRecipe("cac_chickentrough", {Ingredient("seeds", 3), Ingredient("wheat", 3, ModAtlas), Ingredient("boards", 3)},
 RECIPETABS.FARM, TECH.SCIENCE_ONE, nil, "cac_chickentrough_placer", 3, "cac_chickentrough.tex")
 
 AddRecipe("cac_chickencoop", {Ingredient("cac_chicken", 3, ModAtlas), Ingredient("cutgrass", 6), Ingredient("boards", 4)}, 

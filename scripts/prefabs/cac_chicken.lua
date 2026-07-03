@@ -281,7 +281,7 @@ local function commonfn(bank, build, loottable)
     inst.Transform:SetFourFaced()
     MakeCharacterPhysics(inst, 100, .5)
 
-    inst.AnimState:SetScale(.9, .9, .9)
+    inst.Transform:SetScale(.9, .9, .9)
 
     inst.AnimState:SetBank(bank)
     inst.AnimState:SetBuild(build)

@@ -41,3 +41,31 @@ WILLOW.DESCRIBE.CAC_CHICKENMAYONNAISE = "Incredible. The eggs turned into cream.
 WILLOW.DESCRIBE.CAC_CHICKENNUGGETS = "Not on fire. Disappointing."
 WILLOW.DESCRIBE.CAC_CHICKENWINGS = "YES! Finally, food that burns back!"
 WILLOW.DESCRIBE.CAC_CHICKENROTISSERIE = "Now that's a proper use of fire."
+
+WILLOW.DESCRIBE.FLOUR = "I could light it."
+WILLOW.DESCRIBE.LOAFBREAD = "It's just a silly bread."
+WILLOW.DESCRIBE.SPOTSPICE = "Spices... the true spice of life."
+WILLOW.DESCRIBE.SPOTSPRIG = "It's a piece of that pepper-y bush."
+WILLOW.DESCRIBE.PEPPER = "Good. These are the hot ones."
+WILLOW.DESCRIBE.PEPPER_COOKED = "First rule of vegetables: fire make it better."
+WILLOW.DESCRIBE.WHEAT = "How on earth do you eat this?"
+WILLOW.DESCRIBE.WHEAT_COOKED = "Fire makes everything better!"
+
+WILLOW.DESCRIBE.DUG_WHEATPLANT = "Needs a new spot."
+WILLOW.DESCRIBE.WHEATPLANT =
+{
+    GENERIC = "Dry and scratchy.",
+    PICKED = "Nothing left now.",
+    BARREN = "Too dry to care.",
+    BURNING = "Poof!",
+}
+
+WILLOW.DESCRIBE.DUG_SPOTBUSH = "Needs a new spot."
+WILLOW.DESCRIBE.SPOTBUSH =
+{
+    GENERIC = "It smells kind of pepper-y.",
+    PICKED = "Nothing left on it.",
+    BURNING = "Whoops.",
+}
+
+WILLOW.DESCRIBE.MEALGRINDER = "I can smash stuff down with it."

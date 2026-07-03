@@ -41,3 +41,31 @@ WILSON.DESCRIBE.CAC_CHICKENMAYONNAISE = "It looks spreadable."
 WILSON.DESCRIBE.CAC_CHICKENNUGGETS = "Processed, breaded, and oddly fascinating."
 WILSON.DESCRIBE.CAC_CHICKENROTISSERIE = "Winner, winner! Chicken dinner!"
 WILSON.DESCRIBE.CAC_CHICKENWINGS = "Never underestimate the power of brand recognition."
+
+WILSON.DESCRIBE.FLOUR = "For making breads."
+WILSON.DESCRIBE.LOAFBREAD = "A bread."
+WILSON.DESCRIBE.SPOTSPICE = "Flavorful."
+WILSON.DESCRIBE.SPOTSPRIG = "I could grind it up to make a spice."
+WILSON.DESCRIBE.PEPPER = "Nice and spicy."
+WILSON.DESCRIBE.PEPPER_COOKED = "It was already hot to begin with."
+WILSON.DESCRIBE.WHEAT = "It looks a bit grainy."
+WILSON.DESCRIBE.WHEAT_COOKED = "It looks a bit grainy."
+
+WILSON.DESCRIBE.DUG_WHEATPLANT = "I should plant it somewhere better."
+WILSON.DESCRIBE.WHEATPLANT =
+{
+    GENERIC = "Wild grain, growing freely.",
+    PICKED = "It needs time to grow back.",
+    BARREN = "It's far too dry to survive.",
+    BURNING = "All that grain is lost.",
+}
+
+WILSON.DESCRIBE.DUG_SPOTBUSH = "I should plant it somewhere suitable."
+WILSON.DESCRIBE.SPOTBUSH =
+{
+    GENERIC = "It reminds me of those tentacle monsters.",
+    PICKED = "It needs time to recover.",
+    BURNING = "There goes the shrub.",
+}
+
+WILSON.DESCRIBE.MEALGRINDER = "The daily grind."

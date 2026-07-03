@@ -462,7 +462,7 @@ local function fn()
 
     MakeObstaclePhysics(inst, .5)
 
-    inst.AnimState:SetScale(1.2, 1.2, 1.2)
+    inst.Transform:SetScale(1.2, 1.2, 1.2)
 
     inst.AnimState:SetBank("cac_chickencoop")
     inst.AnimState:SetBuild("cac_chickencoop")

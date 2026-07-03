@@ -8,6 +8,11 @@ PrefabFiles =
     "cac_chicken_eggs",
     "cac_chicken_eggs_fx",
     "cac_chickencoop",
+    "cac_chickenfoods",
+    "cac_chickeningredients",
+    "cac_chickenplantables",
     "cac_chickenspawner",
     "cac_chickentrough",
+    "spotbush",
+    "wheatplant",
 }

@@ -134,7 +134,7 @@ local function fn()
 
     MakeObstaclePhysics(inst, 1)
 
-    inst.AnimState:SetScale(1.1, 1.1, 1.1)
+    inst.Transform:SetScale(1.1, 1.1, 1.1)
 
     inst.AnimState:SetBank("cac_chickentrough")
     inst.AnimState:SetBuild("cac_chickentrough")

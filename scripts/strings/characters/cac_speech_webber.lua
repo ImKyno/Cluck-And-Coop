@@ -41,3 +41,31 @@ WEBBER.DESCRIBE.CAC_CHICKENMAYONNAISE = "Mayo!"
 WEBBER.DESCRIBE.CAC_CHICKENNUGGETS = "We like them! They're fun-sized!"
 WEBBER.DESCRIBE.CAC_CHICKENROTISSERIE = "It's spinning! And it smells amazing!"
 WEBBER.DESCRIBE.CAC_CHICKENWINGS = "Spicy! Spicy! SPICY!"
+
+WEBBER.DESCRIBE.FLOUR = "Mom used this to make pizza for us."
+WEBBER.DESCRIBE.LOAFBREAD = "Mum always said bread can be good in most of foods."
+WEBBER.DESCRIBE.SPOTSPICE = "We ground it all up."
+WEBBER.DESCRIBE.SPOTSPRIG = "It doesn't taste very good on its own."
+WEBBER.DESCRIBE.PEPPER = "It's so small and cute!"
+WEBBER.DESCRIBE.PEPPER_COOKED = "We bet it's spicy."
+WEBBER.DESCRIBE.WHEAT = "If only We were back at the mill."
+WEBBER.DESCRIBE.WHEAT_COOKED = "Not very tasty."
+
+WEBBER.DESCRIBE.DUG_WHEATPLANT = "We can plant it again!"
+WEBBER.DESCRIBE.WHEATPLANT =
+{
+    GENERIC = "A primary source food!",
+    PICKED = "Nothing left now.",
+    BARREN = "It's all dried up.",
+    BURNING = "Hey! Stop that!",
+}
+
+WEBBER.DESCRIBE.DUG_SPOTBUSH = "We should plant it somewhere!"
+WEBBER.DESCRIBE.SPOTBUSH =
+{
+    GENERIC = "What a cool purple shrub.",
+    PICKED = "Nothing to pick now.",
+    BURNING = "Hey! Stop that!",
+}
+
+WEBBER.DESCRIBE.MEALGRINDER = "We want to do the grinding!"

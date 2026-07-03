@@ -41,3 +41,31 @@ WHEELER.DESCRIBE.CAC_CHICKENMAYONNAISE = "Good on just about anything."
 WHEELER.DESCRIBE.CAC_CHICKENNUGGETS = "Can't eat just one."
 WHEELER.DESCRIBE.CAC_CHICKENROTISSERIE = "Smells amazing."
 WHEELER.DESCRIBE.CAC_CHICKENWINGS = "Finger food."
+
+WHEELER.DESCRIBE.FLOUR = "The first stage of a good meal."
+WHEELER.DESCRIBE.LOAFBREAD = "Finally! Bread!"
+WHEELER.DESCRIBE.SPOTSPICE = "For spicing my meals."
+WHEELER.DESCRIBE.SPOTSPRIG = "Hmm. I could make a spice with this."
+WHEELER.DESCRIBE.PEPPER = "This will spice things up."
+WHEELER.DESCRIBE.PEPPER_COOKED = "Hot pepper!"
+WHEELER.DESCRIBE.WHEAT = "Wheat!"
+WHEELER.DESCRIBE.WHEAT_COOKED = "Just some cooked grains."
+
+WHEELER.DESCRIBE.DUG_WHEATPLANT = "I could plant it somewhere better."
+WHEELER.DESCRIBE.WHEATPLANT =
+{
+    GENERIC = "A patch of wheat plant.",
+    PICKED = "It will grow grains back, eventually.",
+    BARREN = "Looks really dry.",
+    BURNING = "Whoa! That's bad!",
+}
+
+WHEELER.DESCRIBE.DUG_SPOTBUSH = "I should plant it again."
+WHEELER.DESCRIBE.SPOTBUSH =
+{
+    GENERIC = "Just a shrub.",
+    PICKED = "Guess it'll grow back.",
+    BURNING = "Whoa! That's bad!",
+}
+
+WHEELER.DESCRIBE.MEALGRINDER = "For grinding cooking ingredients."

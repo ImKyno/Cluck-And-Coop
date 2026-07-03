@@ -7,12 +7,15 @@ local INIT_POSTINIT_BRAINS =
 
 local INIT_POSTINIT_COMPONENTS =
 {
+    "stewer",
     "trap",
 }
 
 local INIT_POSTINIT_PREFABS =
 {
     "any",
+    "cookpots",
+    "pig_shop_defs",
 }
 
 local INIT_POSTINIT_SCREENS =

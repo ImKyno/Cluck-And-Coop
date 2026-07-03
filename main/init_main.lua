@@ -7,9 +7,9 @@ local INIT_MAIN_MISC =
     "floatable", -- From [API] Floatable Items.
     "prefabs",
     "recipes",
-    -- "recipes_sorting",
+    "recipes_sorting",
     "actions",
-    -- "cooking",
+    "cooking",
 }
 
 for _, v in pairs(INIT_MAIN_MISC) do

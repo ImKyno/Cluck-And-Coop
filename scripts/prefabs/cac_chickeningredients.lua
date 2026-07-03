@@ -1,0 +1,180 @@
+local function MakeIngredient(data)
+    local assets =
+    {
+        Asset("ANIM", "anim/cac_cooking_ingredients.zip"),
+
+        Asset("IMAGE", "images/inventoryimages/cac_inventoryimages.tex"),
+        Asset("ATLAS", "images/inventoryimages/cac_inventoryimages.xml"),
+        Asset("ATLAS_BUILD", "images/inventoryimages/cac_inventoryimages.xml", 256),
+    }
+
+    local prefabs =
+    {
+        "spoiled_food",
+    }
+
+    local function fn()
+        local inst = CreateEntity()
+
+        inst.entity:AddTransform()
+        inst.entity:AddAnimState()
+        inst.entity:AddSoundEmitter()
+
+        inst.Transform:SetScale(data.scale or 1, data.scale or 1, data.scale or 1)
+
+        MakeInventoryPhysics(inst)
+
+        inst.AnimState:SetBank("cac_cooking_ingredients")
+        inst.AnimState:SetBuild("cac_cooking_ingredients")
+        inst.AnimState:PlayAnimation(data.anim, false)
+
+        if data.fireproof ~= nil then
+            inst:AddTag("fireproof")
+        end
+
+        if data.tags ~= nil then
+            for k, v in pairs(data.tags) do
+                inst:AddTag(v)
+            end
+        end
+
+        inst:AddComponent("bait")
+        inst:AddComponent("inspectable")
+
+        inst:AddComponent("modfloatable")
+        inst.components.modfloatable.size = data.floatsize or "small"
+
+        inst:AddComponent("inventoryitem")
+        inst.components.inventoryitem.nosink = true
+
+        inst:AddComponent("tradable")
+        if data.goldvalue ~= nil then
+            inst.components.tradable.goldvalue = data.goldvalue
+        end
+
+        inst:AddComponent("stackable")
+        inst.components.stackable.maxsize = data.stacksize or TUNING.STACK_SIZE_SMALLITEM
+
+        if data.cookable ~= nil then
+            inst:AddComponent("cookable")
+            inst.components.cookable.product = data.cookable
+        end
+
+        if data.edible ~= nil then
+            inst:AddComponent("edible")
+            inst.components.edible.healthvalue = data.health or 0
+            inst.components.edible.hungervalue = data.hunger or 0
+            inst.components.edible.sanityvalue = data.sanity or 0
+            inst.components.edible.foodtype = data.foodtype or "GENERIC"
+            inst.components.edible.foodstate = data.foodstate or "RAW"
+        end
+
+        if data.perishtime ~= nil and data.perishtime > 0 then
+            inst:AddComponent("perishable")
+            inst.components.perishable:SetPerishTime(data.perishtime)
+            inst.components.perishable:StartPerishing()
+
+            if data.perishproduct ~= nil then
+                inst.components.perishable.onperishreplacement = data.perishproduct
+            else
+                inst.components.perishable.onperishreplacement = "spoiled_food"
+            end
+        end
+
+        if not data.fireproof then
+            MakeSmallBurnable(inst)
+            MakeSmallPropagator(inst)
+        end
+
+        return inst
+    end
+
+    return Prefab(data.name, fn, assets, prefabs)
+end
+
+local ingredients =
+{
+    {
+        name       = "flour",
+        anim       = "flour",
+        tags       = { "flour" },
+    },
+
+    {
+        name       = "spotspice",
+        anim       = "spotspice",
+        tags       = { "spotspice" },
+    },
+
+    {
+        name       = "spotsprig",
+        anim       = "spotsprig",
+        tags       = { "spotsprig", "chickenfood" },
+        health     = TUNING.SPOTSPRIG_HEALTH,
+        hunger     = TUNING.SPOTSPRIG_HUNGER,
+        sanity     = TUNING.SPOTSPRIG_SANITY,
+        foodtype   = "SEEDS",
+        perishtime = TUNING.PERISH_MED,
+        edible     = true,
+    },
+
+    {
+        name       = "pepper",
+        anim       = "pepper",
+        tags       = { "pepper", "veggie" },
+        health     = TUNING.PEPPER_HEALTH,
+        hunger     = TUNING.PEPPER_HUNGER,
+        sanity     = TUNING.PEPPER_SANITY,
+        foodtype   = "VEGGIE",
+        perishtime = TUNING.PERISH_SLOW,
+        cookable   = "pepper_cooked",
+        edible     = true,
+    },
+
+    {
+        name       = "pepper_cooked",
+        anim       = "pepper_cooked",
+        tags       = { "pepper", "veggie" },
+        health     = TUNING.PEPPER_COOKED_HEALTH,
+        hunger     = TUNING.PEPPER_COOKED_HUNGER,
+        sanity     = TUNING.PEPPER_COOKED_SANITY,
+        foodtype   = "VEGGIE",
+        foodstate  = "COOKED",
+        perishtime = TUNING.PERISH_SLOW,
+        edible     = true,
+    },
+
+    {
+        name       = "wheat",
+        anim       = "wheat",
+        tags       = { "wheat", "chickenfood" },
+        health     = TUNING.WHEAT_HEALTH,
+        hunger     = TUNING.WHEAT_HUNGER,
+        sanity     = TUNING.WHEAT_SANITY,
+        foodtype   = "SEEDS",
+        perishtime = TUNING.PERISH_SUPERSLOW,
+        cookable   = "wheat_cooked",
+        edible     = true,
+    },
+
+    {
+        name       = "wheat_cooked",
+        anim       = "wheat_cooked",
+        tags       = { "wheat", "chickenfood" },
+        health     = TUNING.WHEAT_COOKED_HEALTH,
+        hunger     = TUNING.WHEAT_COOKED_HUNGER,
+        sanity     = TUNING.WHEAT_COOKED_SANITY,
+        foodtype   = "SEEDS",
+        foodstate  = "COOKED",
+        perishtime = TUNING.PERISH_SUPERSLOW,
+        edible     = true,
+    },
+}
+
+local prefabs = {}
+
+for k, v in pairs(ingredients) do
+    table.insert(prefabs, MakeIngredient(v))
+end
+
+return unpack(prefabs)

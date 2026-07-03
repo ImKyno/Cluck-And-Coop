@@ -41,3 +41,31 @@ WAXWELL.DESCRIBE.CAC_CHICKENMAYONNAISE = "Ahh... I miss the sundays eating these
 WAXWELL.DESCRIBE.CAC_CHICKENNUGGETS = "A lowbrow indulgence."
 WAXWELL.DESCRIBE.CAC_CHICKENROTISSERIE = "Simple sustenance, prepared adequately."
 WAXWELL.DESCRIBE.CAC_CHICKENWINGS = "Crude, but effective."
+
+WAXWELL.DESCRIBE.FLOUR = "Hmph."
+WAXWELL.DESCRIBE.LOAFBREAD = "Hmph. I need to use this on something."
+WAXWELL.DESCRIBE.SPOTSPICE = "Spicy."
+WAXWELL.DESCRIBE.SPOTSPRIG = "That will spice things up."
+WAXWELL.DESCRIBE.PEPPER = "Looks like the spicy kind."
+WAXWELL.DESCRIBE.PEPPER_COOKED = "Slighly more exiciting than the usual vegetable."
+WAXWELL.DESCRIBE.WHEAT = "This would be more useful as flour."
+WAXWELL.DESCRIBE.WHEAT_COOKED = "Not very useful anymore, but food nonetheless."
+
+WAXWELL.DESCRIBE.DUG_WHEATPLANT = "Tufty."
+WAXWELL.DESCRIBE.WHEATPLANT =
+{
+    GENERIC = "Crude, but useful.",
+    PICKED = "Depleted.",
+    BARREN = "Pathetic.",
+    BURNING = "Ruined.",
+}
+
+WAXWELL.DESCRIBE.DUG_SPOTBUSH = "What an aromatic bush."
+WAXWELL.DESCRIBE.SPOTBUSH =
+{
+    GENERIC = "Aromatic.",
+    PICKED = "Depleted.",
+    BURNING = "Predictable.",
+}
+
+WAXWELL.DESCRIBE.MEALGRINDER = "This looks like it requires hard labor."

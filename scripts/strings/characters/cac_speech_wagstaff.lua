@@ -41,3 +41,31 @@ WAGSTAFF.DESCRIBE.CAC_CHICKENMAYONNAISE = "An emulsion of surprising utility."
 WAGSTAFF.DESCRIBE.CAC_CHICKENNUGGETS = "Conveniently portioned protein."
 WAGSTAFF.DESCRIBE.CAC_CHICKENROTISSERIE = "Rotational cooking yields excellent results."
 WAGSTAFF.DESCRIBE.CAC_CHICKENWINGS = "Aerodynamics no longer required."
+
+WAGSTAFF.DESCRIBE.FLOUR = "Finely milled cereal grain."
+WAGSTAFF.DESCRIBE.LOAFBREAD = "A properly baked leavened food source."
+WAGSTAFF.DESCRIBE.SPOTSPICE = "A processed culinary seasoning."
+WAGSTAFF.DESCRIBE.SPOTSPRIG = "An aromatic herb with culinary applications."
+WAGSTAFF.DESCRIBE.PEPPER = "Its capsaicin concentration appears considerable."
+WAGSTAFF.DESCRIBE.PEPPER_COOKED = "Thermal processing has improved its digestibility."
+WAGSTAFF.DESCRIBE.WHEAT = "An excellent source of grain."
+WAGSTAFF.DESCRIBE.WHEAT_COOKED = "Cooking has altered its structural composition."
+
+WAGSTAFF.DESCRIBE.DUG_WHEATPLANT = "Ready for transplantation."
+WAGSTAFF.DESCRIBE.WHEATPLANT =
+{
+    GENERIC = "Growth appears nominal.",
+    PICKED = "The harvest cycle has concluded.",
+    BARREN = "It currently lacks productive capacity.",
+    BURNING = "An unfortunate loss of research material.",
+}
+
+WAGSTAFF.DESCRIBE.DUG_SPOTBUSH = "Suitable for relocation."
+WAGSTAFF.DESCRIBE.SPOTBUSH =
+{
+    GENERIC = "A healthy specimen.",
+    PICKED = "The useful foliage has been removed.", 
+    BURNING = "Rapid oxidation is underway!",
+}
+
+WAGSTAFF.DESCRIBE.MEALGRINDER = "A mechanical grain processing apparatus." 
