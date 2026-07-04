@@ -1,6 +1,8 @@
 local _G      = GLOBAL
 local require = _G.require
 
+require("map/cac_customise_pork")
+
 local INIT_WORLDGEN =
 {
     "static_layouts",

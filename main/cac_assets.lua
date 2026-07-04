@@ -7,14 +7,17 @@ Assets =
     Asset("ATLAS", "images/inventoryimages/cac_inventoryimages.xml"),
     Asset("ATLAS_BUILD", "images/inventoryimages/cac_inventoryimages.xml", 256),
 
-    Asset("IMAGE", "images/recipetabimages/cac_recipetabimages.tex"),
-    Asset("ATLAS", "images/recipetabimages/cac_recipetabimages.xml"),
+    Asset("IMAGE", "images/customiseimages/cac_customiseimages.tex"),
+    Asset("ATLAS", "images/customiseimages/cac_customiseimages.xml"),
 
     Asset("IMAGE", "images/ingredientimages/cac_ingredientimages.tex"),
     Asset("ATLAS", "images/ingredientimages/cac_ingredientimages.xml"),
 
     Asset("IMAGE", "images/minimapimages/cac_minimapimages.tex"),
     Asset("ATLAS", "images/minimapimages/cac_minimapimages.xml"),
+
+    Asset("IMAGE", "images/recipetabimages/cac_recipetabimages.tex"),
+    Asset("ATLAS", "images/recipetabimages/cac_recipetabimages.xml"),
 }
 
 -- Minimap Icons.
