@@ -107,6 +107,7 @@ local function MakePreparedFood(data)
         inst.components.edible.caffeineduration = data.caffeineduration or 0
         inst.components.edible.temperaturebump = data.temperaturebump or 0
         inst.components.edible.antihistamine = data.antihistamine or 0
+        inst.components.edible:SetOnEatenFn(data.oneatenfn)
 
         if data.boost_surf ~= nil then
             inst.components.edible.surferdelta = TUNING.HYDRO_FOOD_BONUS_SURF

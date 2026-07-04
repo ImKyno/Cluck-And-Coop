@@ -1,5 +1,11 @@
 local WAGSTAFF = STRINGS.CHARACTERS.WAGSTAFF
 
+WAGSTAFF.ANNOUNCE_CAC_DAMAGEBUFF_START = "Excellent! My striking force has measurably increased!"
+WAGSTAFF.ANNOUNCE_CAC_DAMAGEBUFF_END = "Blast. My enhanced strength has dissipated."
+
+WAGSTAFF.ANNOUNCE_CAC_HUNGERBUFF_START = "Curious! My metabolism appears significantly more efficient!"
+WAGSTAFF.ANNOUNCE_CAC_HUNGERBUFF_END = "Hmm. Metabolic efficiency has returned to baseline."
+
 WAGSTAFF.DESCRIBE.CAC_CHICKEN =
 {
     GENERIC = "Remarkably efficient egg-producing livestock.",
@@ -33,13 +39,16 @@ WAGSTAFF.DESCRIBE.CAC_CHICKEN_EGG_LARGE_CRACKED =
     HATCHING = "Fascinating! It's emerging.",
 }
 
+WAGSTAFF.DESCRIBE.CAC_CHICKENBREAKFAST = "Precisely the fuel my intellect requires!"
 WAGSTAFF.DESCRIBE.CAC_CHICKENBURGER = "A practical meal."
 WAGSTAFF.DESCRIBE.CAC_CHICKENCROQUET = "Adequately engineered cuisine."
 WAGSTAFF.DESCRIBE.CAC_CHICKENEGGSOUP = "A nutritious suspension."
 WAGSTAFF.DESCRIBE.CAC_CHICKENEGGSTEW = "Efficient caloric intake."
 WAGSTAFF.DESCRIBE.CAC_CHICKENMAYONNAISE = "An emulsion of surprising utility."
 WAGSTAFF.DESCRIBE.CAC_CHICKENNUGGETS = "Conveniently portioned protein."
+WAGSTAFF.DESCRIBE.CAC_CHICKENOMELETTE = "Excellent! The proteins appear perfectly denatured."
 WAGSTAFF.DESCRIBE.CAC_CHICKENROTISSERIE = "Rotational cooking yields excellent results."
+WAGSTAFF.DESCRIBE.CAC_CHICKENTALLEGGS = "Curious! What produced specimens of this size?"
 WAGSTAFF.DESCRIBE.CAC_CHICKENWINGS = "Aerodynamics no longer required."
 
 WAGSTAFF.DESCRIBE.FLOUR = "Finely milled cereal grain."

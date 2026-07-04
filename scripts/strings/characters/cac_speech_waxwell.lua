@@ -1,5 +1,11 @@
 local WAXWELL = STRINGS.CHARACTERS.WAXWELL
 
+WAXWELL.ANNOUNCE_CAC_DAMAGEBUFF_START = "Such intoxicating brutality."
+WAXWELL.ANNOUNCE_CAC_DAMAGEBUFF_END = "How dreadfully mundane again."
+
+WAXWELL.ANNOUNCE_CAC_HUNGERBUFF_START = "How convenient."
+WAXWELL.ANNOUNCE_CAC_HUNGERBUFF_END = "Hunger is such a tedious nuisance."
+
 WAXWELL.DESCRIBE.CAC_CHICKEN =
 {
     GENERIC = "Foul fowl.",
@@ -33,13 +39,16 @@ WAXWELL.DESCRIBE.CAC_CHICKEN_EGG_LARGE_CRACKED =
     HATCHING = "Finally. Do hurry up.",
 }
 
+WAXWELL.DESCRIBE.CAC_CHICKENBREAKFAST = "At least it's hot."
 WAXWELL.DESCRIBE.CAC_CHICKENBURGER = "Simple, yet annoyingly satisfying."
 WAXWELL.DESCRIBE.CAC_CHICKENCROQUET = "My fingers are tainted with oil."
 WAXWELL.DESCRIBE.CAC_CHICKENEGGSOUP = "Modest fare, but effective."
 WAXWELL.DESCRIBE.CAC_CHICKENEGGSTEW = "Simple sustenance, prepared adequately."
 WAXWELL.DESCRIBE.CAC_CHICKENMAYONNAISE = "Ahh... I miss the sundays eating these on lunch."
 WAXWELL.DESCRIBE.CAC_CHICKENNUGGETS = "A lowbrow indulgence."
+WAXWELL.DESCRIBE.CAC_CHICKENOMELETTE = "We couldn't even spare a little salt?"
 WAXWELL.DESCRIBE.CAC_CHICKENROTISSERIE = "Simple sustenance, prepared adequately."
+WAXWELL.DESCRIBE.CAC_CHICKENTALLEGGS = "It's been a while since I've had a good chicken egg."
 WAXWELL.DESCRIBE.CAC_CHICKENWINGS = "Crude, but effective."
 
 WAXWELL.DESCRIBE.FLOUR = "Hmph."

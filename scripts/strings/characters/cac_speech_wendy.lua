@@ -1,5 +1,11 @@
 local WENDY = STRINGS.CHARACTERS.WENDY
 
+WENDY.ANNOUNCE_CAC_DAMAGEBUFF_START = "Pain for pain. A fair exchange."
+WENDY.ANNOUNCE_CAC_DAMAGEBUFF_END = "The fury fades, as all things do."
+
+WENDY.ANNOUNCE_CAC_HUNGERBUFF_START = "Even hunger grows quieter."
+WENDY.ANNOUNCE_CAC_HUNGERBUFF_END = "The emptiness returns."
+
 WENDY.DESCRIBE.CAC_CHICKEN =
 {
     GENERIC = "Hideous poultry.",
@@ -33,13 +39,16 @@ WENDY.DESCRIBE.CAC_CHICKEN_EGG_LARGE_CRACKED =
     HATCHING = "It emerges, unaware of its tragic fate.",
 }
 
+WENDY.DESCRIBE.CAC_CHICKENBREAKFAST = "A healthy die for a long life. How dreadful."
 WENDY.DESCRIBE.CAC_CHICKENBURGER = "Comfort food, briefly delaying despair."
 WENDY.DESCRIBE.CAC_CHICKENCROQUET = "All dough."
 WENDY.DESCRIBE.CAC_CHICKENEGGSOUP = "A quiet warmth in a cold world."
 WENDY.DESCRIBE.CAC_CHICKENEGGSTEW = "Life, boiled down into a pot."
 WENDY.DESCRIBE.CAC_CHICKENMAYONNAISE = "Poor eggs, they had no choice."
 WENDY.DESCRIBE.CAC_CHICKENNUGGETS = "Even the chicken was broken into pieces."
+WENDY.DESCRIBE.CAC_CHICKENOMELETTE = "Plain is fine. Why hope for anything more?"
 WENDY.DESCRIBE.CAC_CHICKENROTISSERIE = "Turning endlessly, as all things do."
+WENDY.DESCRIBE.CAC_CHICKENTALLEGGS = "A life snatched away... and wrapped in fried sausage."
 WENDY.DESCRIBE.CAC_CHICKENWINGS = "Pain, even in flavor."
 
 WENDY.DESCRIBE.FLOUR = "Flour, flour, flour... floor."

@@ -1,5 +1,11 @@
 local WOODLEGS = STRINGS.CHARACTERS.WOODLEGS
 
+WOODLEGS.ANNOUNCE_CAC_DAMAGEBUFF_START = "Arrr! I've got the fight o' ten pirates!"
+WOODLEGS.ANNOUNCE_CAC_DAMAGEBUFF_END = "Bah, the extra bite be gone."
+
+WOODLEGS.ANNOUNCE_CAC_HUNGERBUFF_START = "Har har! Me belly won't be askin' fer grub fer a while!"
+WOODLEGS.ANNOUNCE_CAC_HUNGERBUFF_END = "Arrr... me stomach be growlin' again."
+
 WOODLEGS.DESCRIBE.CAC_CHICKEN =
 {
     GENERIC = "Ye'll make a fine supper one day.",
@@ -33,13 +39,16 @@ WOODLEGS.DESCRIBE.CAC_CHICKEN_EGG_LARGE_CRACKED =
     HATCHING = "Out ye come, little matey!",
 }
 
+WOODLEGS.DESCRIBE.CAC_CHICKENBREAKFAST = "A proper breakfast fer a hard day's sailin'."
 WOODLEGS.DESCRIBE.CAC_CHICKENBURGER = "A hearty bite."
 WOODLEGS.DESCRIBE.CAC_CHICKENCROQUET = "Crunchy morsels."
 WOODLEGS.DESCRIBE.CAC_CHICKENEGGSOUP = "Warms an old sailor's bones."
 WOODLEGS.DESCRIBE.CAC_CHICKENEGGSTEW = "Fit fer a long voyage."
 WOODLEGS.DESCRIBE.CAC_CHICKENMAYONNAISE = "Cream o' seas!"
 WOODLEGS.DESCRIBE.CAC_CHICKENNUGGETS = "Tiny treasures!"
+WOODLEGS.DESCRIBE.CAC_CHICKENOMELETTE = "A fine meal fer any sailor."
 WOODLEGS.DESCRIBE.CAC_CHICKENROTISSERIE = "Aye, roasted!"
+WOODLEGS.DESCRIBE.CAC_CHICKENTALLEGGS = "Ye could feed a crew with these!"
 WOODLEGS.DESCRIBE.CAC_CHICKENWINGS = "No flyin' left."
 
 WOODLEGS.DESCRIBE.FLOUR = "Powder fit fer bakin', matey."

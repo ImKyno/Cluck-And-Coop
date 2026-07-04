@@ -19,7 +19,7 @@ local ModTabAtlas       = resolvefilepath("images/recipetabimages/cac_recipetabi
 RECIPETABS.MEALING      =
 {
     str                 = "MEALING",
-    sort                = 15,
+    sort                = 12,
     priority            = 999,
     icon                = "cac_tab_mealing.tex",
     icon_atlas          = ModTabAtlas,

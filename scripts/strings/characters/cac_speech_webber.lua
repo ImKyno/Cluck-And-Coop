@@ -1,5 +1,11 @@
 local WEBBER = STRINGS.CHARACTERS.WEBBER
 
+WEBBER.ANNOUNCE_CAC_DAMAGEBUFF_START = "Whoa! We hit super hard now!"
+WEBBER.ANNOUNCE_CAC_DAMAGEBUFF_END = "We feel less smashy now."
+
+WEBBER.ANNOUNCE_CAC_HUNGERBUFF_START = "We don't feel hungry as fast!"
+WEBBER.ANNOUNCE_CAC_HUNGERBUFF_END = "Uh-oh, we're hungry again."
+
 WEBBER.DESCRIBE.CAC_CHICKEN =
 {
     GENERIC = "Haha! We love chickens!",
@@ -33,13 +39,16 @@ WEBBER.DESCRIBE.CAC_CHICKEN_EGG_LARGE_CRACKED =
     HATCHING = "Hi, baby chicken! Come on out!",
 }
 
+WEBBER.DESCRIBE.CAC_CHICKENBREAKFAST = "Stop trying to trick us into eating our veggies!"
 WEBBER.DESCRIBE.CAC_CHICKENBURGER = "We like burgers! This one's clucky!"
 WEBBER.DESCRIBE.CAC_CHICKENCROQUET = "It's tasty!"
 WEBBER.DESCRIBE.CAC_CHICKENEGGSOUP = "It's like a hug in a bowl!"
 WEBBER.DESCRIBE.CAC_CHICKENEGGSTEW = "It smells really good!"
 WEBBER.DESCRIBE.CAC_CHICKENMAYONNAISE = "Mayo!"
 WEBBER.DESCRIBE.CAC_CHICKENNUGGETS = "We like them! They're fun-sized!"
+WEBBER.DESCRIBE.CAC_CHICKENOMELETTE = "Can we have pancakes instead?"
 WEBBER.DESCRIBE.CAC_CHICKENROTISSERIE = "It's spinning! And it smells amazing!"
+WEBBER.DESCRIBE.CAC_CHICKENTALLEGGS = "Crunchy!"
 WEBBER.DESCRIBE.CAC_CHICKENWINGS = "Spicy! Spicy! SPICY!"
 
 WEBBER.DESCRIBE.FLOUR = "Mom used this to make pizza for us."

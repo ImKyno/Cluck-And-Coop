@@ -1,5 +1,11 @@
 local WHEELER = STRINGS.CHARACTERS.WHEELER
 
+WHEELER.ANNOUNCE_CAC_DAMAGEBUFF_START = "Short bursts of recklessness!"
+WHEELER.ANNOUNCE_CAC_DAMAGEBUFF_END = "Okay, deep breaths. Back to normal."
+
+WHEELER.ANNOUNCE_CAC_HUNGERBUFF_START = "I can last longer without eating!"
+WHEELER.ANNOUNCE_CAC_HUNGERBUFF_END = "It's snack time again."
+
 WHEELER.DESCRIBE.CAC_CHICKEN =
 {
     GENERIC = "Easy there, feathers.",
@@ -33,13 +39,16 @@ WHEELER.DESCRIBE.CAC_CHICKEN_EGG_LARGE_CRACKED =
     HATCHING = "Here comes adventure!",
 }
 
+WHEELER.DESCRIBE.CAC_CHICKENBREAKFAST = "Why waste time washing extra dishes when you can eat out of the pan?"
 WHEELER.DESCRIBE.CAC_CHICKENBURGER = "Now we're talking."
 WHEELER.DESCRIBE.CAC_CHICKENCROQUET = "Crunchy little snacks."
 WHEELER.DESCRIBE.CAC_CHICKENEGGSOUP = "This one makes for a really good meal."
 WHEELER.DESCRIBE.CAC_CHICKENEGGSTEW = "Hits the spot."
 WHEELER.DESCRIBE.CAC_CHICKENMAYONNAISE = "Good on just about anything."
 WHEELER.DESCRIBE.CAC_CHICKENNUGGETS = "Can't eat just one."
+WHEELER.DESCRIBE.CAC_CHICKENOMELETTE = "Just how I like my eggs, quick and easy."
 WHEELER.DESCRIBE.CAC_CHICKENROTISSERIE = "Smells amazing."
+WHEELER.DESCRIBE.CAC_CHICKENTALLEGGS = "That's a monster sized breakfast!"
 WHEELER.DESCRIBE.CAC_CHICKENWINGS = "Finger food."
 
 WHEELER.DESCRIBE.FLOUR = "The first stage of a good meal."

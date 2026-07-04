@@ -1,5 +1,11 @@
 local WALANI = STRINGS.CHARACTERS.WALANI
 
+WALANI.ANNOUNCE_CAC_DAMAGEBUFF_START = "Alright, more punch, but I better watch myself."
+WALANI.ANNOUNCE_CAC_DAMAGEBUFF_END = "Back to regular wear and tear."
+
+WALANI.ANNOUNCE_CAC_HUNGERBUFF_START = "That'll keep me goin' longer."
+WALANI.ANNOUNCE_CAC_HUNGERBUFF_END = "Alright, time for another meal."
+
 WALANI.DESCRIBE.CAC_CHICKEN =
 {
     GENERIC = "Love the look, little chicken.",
@@ -33,13 +39,16 @@ WALANI.DESCRIBE.CAC_CHICKEN_EGG_LARGE_CRACKED =
     HATCHING = "Looks like it's ready to roll out!",
 }
 
+WALANI.DESCRIBE.CAC_CHICKENBREAKFAST = "Less dishes to wash if you leave it in the pan."
 WALANI.DESCRIBE.CAC_CHICKENBURGER = "Filling, and efficient."
 WALANI.DESCRIBE.CAC_CHICKENCROQUET = "Dough snack."
 WALANI.DESCRIBE.CAC_CHICKENEGGSOUP = "Simple, hot, and keeps you goin'."
 WALANI.DESCRIBE.CAC_CHICKENEGGSTEW = "Keeps you fed and on your feet."
 WALANI.DESCRIBE.CAC_CHICKENMAYONNAISE = "It's good, but needs something to come along."
 WALANI.DESCRIBE.CAC_CHICKENNUGGETS = "Quick, easy, gets the job done."
+WALANI.DESCRIBE.CAC_CHICKENOMELETTE = "Nice and simple."
 WALANI.DESCRIBE.CAC_CHICKENROTISSERIE = "Slow turn, steady cook. I respect that."
+WALANI.DESCRIBE.CAC_CHICKENTALLEGGS = "What's this, some kinda fancy boiled egg?"
 WALANI.DESCRIBE.CAC_CHICKENWINGS = "Now that wakes you up."
 
 WALANI.DESCRIBE.FLOUR = "Hmm, this can be useful for making meals."

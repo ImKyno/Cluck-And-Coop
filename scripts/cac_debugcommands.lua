@@ -32,13 +32,16 @@ function c_cacallchickenfood()
             player.components.inventory:Equip(c_spawn("krampus_sack", nil, true))
         end
 
+        c_give("cac_chickenbreakfast",  40, true)
         c_give("cac_chickenburger",     40, true)
         c_give("cac_chickencroquet",    40, true)
         c_give("cac_chickeneggsoup",    40, true)
         c_give("cac_chickeneggstew",    40, true)
         c_give("cac_chickenmayonnaise", 40, true)
         c_give("cac_chickennuggets",    40, true)
+        c_give("cac_chickenomelette",   40, true)
         c_give("cac_chickenrotisserie", 40, true)
+        c_give("cac_chickentalleggs",   40, true)
         c_give("cac_chickenwings",      40, true)
         c_give("loafbread",             40, true)
     end
@@ -95,6 +98,17 @@ function c_cacspawncookpots(warly)
             if cookpot then
                 cookpot.Transform:SetPosition(x + 5 * math.cos(i * sector), y, z + 5 * math.sin(i * sector))
             end
+        end
+    end
+end
+
+function c_cacremovedebuffs()
+    local player = GetPlayer()
+
+    if player ~= nil then
+        if player.components.debuffable ~= nil then
+            player.components.debuffable:RemoveAllDebuffs()
+            print("Cluck and Coop Mod - Removed All Debuffs from player:", player)
         end
     end
 end

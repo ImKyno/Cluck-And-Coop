@@ -1,5 +1,11 @@
 local WILSON = STRINGS.CHARACTERS.GENERIC
 
+WILSON.ANNOUNCE_CAC_DAMAGEBUFF_START = "My strength has increased, though at a cost..."
+WILSON.ANNOUNCE_CAC_DAMAGEBUFF_END = "My heightened aggression seems to have subsided."
+
+WILSON.ANNOUNCE_CAC_HUNGERBUFF_START = "My metabolism seems more efficient."
+WILSON.ANNOUNCE_CAC_HUNGERBUFF_END = "My hunger rate appears to be normal again."
+
 WILSON.DESCRIBE.CAC_CHICKEN =
 {
     GENERIC = "It's a little chicken.",
@@ -33,13 +39,16 @@ WILSON.DESCRIBE.CAC_CHICKEN_EGG_LARGE_CRACKED =
     HATCHING = "I think it will hatch very soon!",
 }
 
+WILSON.DESCRIBE.CAC_CHICKENBREAKFAST = "Breakfast is the most scientific meal of the day."
 WILSON.DESCRIBE.CAC_CHICKENBURGER = "A fascinating fusion of poultry and bread."
 WILSON.DESCRIBE.CAC_CHICKENCROQUET = "It's a chicken afternoon snack."
 WILSON.DESCRIBE.CAC_CHICKENEGGSOUP = "A simple yet nourishing protein solution."
 WILSON.DESCRIBE.CAC_CHICKENEGGSTEW = "A hearty combination of poultry and eggs."
 WILSON.DESCRIBE.CAC_CHICKENMAYONNAISE = "It looks spreadable."
 WILSON.DESCRIBE.CAC_CHICKENNUGGETS = "Processed, breaded, and oddly fascinating."
+WILSON.DESCRIBE.CAC_CHICKENOMELETTE = "It could use some bacon."
 WILSON.DESCRIBE.CAC_CHICKENROTISSERIE = "Winner, winner! Chicken dinner!"
+WILSON.DESCRIBE.CAC_CHICKENTALLEGGS = "A breakthrough in breakfast technology!"
 WILSON.DESCRIBE.CAC_CHICKENWINGS = "Never underestimate the power of brand recognition."
 
 WILSON.DESCRIBE.FLOUR = "For making breads."

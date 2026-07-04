@@ -1,5 +1,11 @@
 local WOLFGANG = STRINGS.CHARACTERS.WOLFGANG
 
+WOLFGANG.ANNOUNCE_CAC_DAMAGEBUFF_START = "Wolfgang is UNSTOPPABLE! Smash all things!"
+WOLFGANG.ANNOUNCE_CAC_DAMAGEBUFF_END = "Wolfgang no longer feels mighty rage..."
+
+WOLFGANG.ANNOUNCE_CAC_HUNGERBUFF_START = "Wolfgang stays full longer!"
+WOLFGANG.ANNOUNCE_CAC_HUNGERBUFF_END = "Wolfgang is hungry again..."
+
 WOLFGANG.DESCRIBE.CAC_CHICKEN =
 {
     GENERIC = "Little cluck bird.",
@@ -33,13 +39,16 @@ WOLFGANG.DESCRIBE.CAC_CHICKEN_EGG_LARGE_CRACKED =
     HATCHING = "Ha! Baby bird comes out soon!",
 }
 
+WOLFGANG.DESCRIBE.CAC_CHICKENBREAKFAST = "Egg with vegetables, a mighty breakfast!"
 WOLFGANG.DESCRIBE.CAC_CHICKENBURGER = "Chicken sandwich make Wolfgang strong!"
 WOLFGANG.DESCRIBE.CAC_CHICKENCROQUET = "Is little snack."
 WOLFGANG.DESCRIBE.CAC_CHICKENEGGSOUP = "Soup make Wolfgang feel strong and cozy!"
 WOLFGANG.DESCRIBE.CAC_CHICKENEGGSTEW = "Big stew make Wolfgang very full!"
 WOLFGANG.DESCRIBE.CAC_CHICKENMAYONNAISE = "Is tasty!"
 WOLFGANG.DESCRIBE.CAC_CHICKENNUGGETS = "Tiny chicken pieces make Wolfgang slightly strong."
+WOLFGANG.DESCRIBE.CAC_CHICKENOMELETTE = "More egg to feed muscles!"
 WOLFGANG.DESCRIBE.CAC_CHICKENROTISSERIE = "Spinning chicken make Wolfgang very hungry!"
+WOLFGANG.DESCRIBE.CAC_CHICKENTALLEGGS = "Will make good workout for Wolfgang's jaw!"
 WOLFGANG.DESCRIBE.CAC_CHICKENWINGS = "Spicy wings make Wolfgang VERY STRONG!"
 
 WOLFGANG.DESCRIBE.FLOUR = "Is not proper food!"

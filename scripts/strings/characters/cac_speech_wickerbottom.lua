@@ -1,5 +1,11 @@
 local WICKERBOTTOM = STRINGS.CHARACTERS.WICKERBOTTOM
 
+WICKERBOTTOM.ANNOUNCE_CAC_DAMAGEBUFF_START = "A temporary surge in aggression and vulnerability."
+WICKERBOTTOM.ANNOUNCE_CAC_DAMAGEBUFF_END = "My constitution appears stabilized."
+
+WICKERBOTTOM.ANNOUNCE_CAC_HUNGERBUFF_START = "A temporary reduction in caloric expenditure."
+WICKERBOTTOM.ANNOUNCE_CAC_HUNGERBUFF_END = "My metabolic rate has normalized."
+
 WICKERBOTTOM.DESCRIBE.CAC_CHICKEN =
 {
     GENERIC = "A wild Gallus Gallus",
@@ -33,13 +39,16 @@ WICKERBOTTOM.DESCRIBE.CAC_CHICKEN_EGG_LARGE_CRACKED =
     HATCHING = "Ah, the chick is about to pip through the shell.",
 }
 
+WICKERBOTTOM.DESCRIBE.CAC_CHICKENBREAKFAST = "A healthy, balanced breakfast."
 WICKERBOTTOM.DESCRIBE.CAC_CHICKENBURGER = "A modern reinterpretation of the sandwich."
 WICKERBOTTOM.DESCRIBE.CAC_CHICKENCROQUET = "It's a common type of snack from the south hemisphere."
 WICKERBOTTOM.DESCRIBE.CAC_CHICKENEGGSOUP = "A classic broth-based restorative."
 WICKERBOTTOM.DESCRIBE.CAC_CHICKENEGGSTEW = "A nourishing stew rich in protein."
 WICKERBOTTOM.DESCRIBE.CAC_CHICKENMAYONNAISE = "A cream made out of eggs and dijon."
 WICKERBOTTOM.DESCRIBE.CAC_CHICKENNUGGETS = "An excessively processed poultry product."
+WICKERBOTTOM.DESCRIBE.CAC_CHICKENOMELETTE = "It would be nice to have some buttered toast to go with it."
 WICKERBOTTOM.DESCRIBE.CAC_CHICKENROTISSERIE = "A most efficient method of roasting poultry."
+WICKERBOTTOM.DESCRIBE.CAC_CHICKENTALLEGGS = "Like most comfort food, it will likely wreak havoc on the arteries."
 WICKERBOTTOM.DESCRIBE.CAC_CHICKENWINGS = "Capsaicin-rich avian appendages."
 
 WICKERBOTTOM.DESCRIBE.FLOUR = "I could make some foods with it."

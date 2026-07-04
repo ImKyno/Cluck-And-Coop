@@ -1,5 +1,11 @@
 local WOODIE = STRINGS.CHARACTERS.WOODIE
 
+WOODIE.ANNOUNCE_CAC_DAMAGEBUFF_START = "Guess I'm swingin' harder than usual!"
+WOODIE.ANNOUNCE_CAC_DAMAGEBUFF_END = "Easy there, back to normal."
+
+WOODIE.ANNOUNCE_CAC_HUNGERBUFF_START = "Nice! Won't need a snack so soon."
+WOODIE.ANNOUNCE_CAC_HUNGERBUFF_END = "Back to feelin' peckish again."
+
 WOODIE.DESCRIBE.CAC_CHICKEN =
 {
     GENERIC = "A bird's a bird.",
@@ -33,13 +39,16 @@ WOODIE.DESCRIBE.CAC_CHICKEN_EGG_LARGE_CRACKED =
     HATCHING = "There she goes! Little one's comin' out!",
 }
 
+WOODIE.DESCRIBE.CAC_CHICKENBREAKFAST = "Veggies? Did I run outta of bacon and peppers?"
 WOODIE.DESCRIBE.CAC_CHICKENBURGER = "Now that's a proper meal, eh?"
 WOODIE.DESCRIBE.CAC_CHICKENCROQUET = "Not bad, not bad..."
 WOODIE.DESCRIBE.CAC_CHICKENEGGSOUP = "Hits the spot on a cold day, eh?"
 WOODIE.DESCRIBE.CAC_CHICKENEGGSTEW = "Good, solid stew. Can't complain."
 WOODIE.DESCRIBE.CAC_CHICKENMAYONNAISE = "It's tasteful and creamy."
 WOODIE.DESCRIBE.CAC_CHICKENNUGGETS = "Good snack, eh?"
+WOODIE.DESCRIBE.CAC_CHICKENOMELETTE = "Delicious revenge."
 WOODIE.DESCRIBE.CAC_CHICKENROTISSERIE = "Smells like a Sunday supper, eh?"
+WOODIE.DESCRIBE.CAC_CHICKENTALLEGGS = "A hearty breakfast and one less bird in the world, what could be better?"
 WOODIE.DESCRIBE.CAC_CHICKENWINGS = "These got a real kick to 'em!"
 
 WOODIE.DESCRIBE.FLOUR = "It's for breads, eh?"

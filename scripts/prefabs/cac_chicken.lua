@@ -279,9 +279,10 @@ local function commonfn(bank, build, loottable)
     shadow:SetSize(1, 0.75)
 
     inst.Transform:SetFourFaced()
-    MakeCharacterPhysics(inst, 100, .5)
-
     inst.Transform:SetScale(.9, .9, .9)
+
+    MakeCharacterPhysics(inst, 75, .5)
+    MakePoisonableCharacter(inst)
 
     inst.AnimState:SetBank(bank)
     inst.AnimState:SetBuild(build)

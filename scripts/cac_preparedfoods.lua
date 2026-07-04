@@ -1,5 +1,20 @@
 local foods =
 {
+    cac_chickenbreakfast =
+    {
+        test = function(cooker, names, tags) return (tags.chickenegg and tags.chickenegg >= 1)
+        and (tags.veggie and tags.veggie >= 1) and tags.spotspice and not tags.meat and not tags.dairy end,
+        priority = 1,
+        foodtype = "MEAT",
+        perishtime = TUNING.PERISH_PRESERVED,
+        health = 20,
+        hunger = 37.5,
+        sanity = 5,
+        cooktime = 1,
+        buildoverride = "cac_cook_pot_food",
+        -- 1x Chicken Egg, 1x Carrot, 1x Spot Spice, 1x Twigs.
+    },
+
     cac_chickenburger =
     {
         test = function(cooker, names, tags) return (names.drumstick or names.drumstick_cooked) and tags.foliage
@@ -12,7 +27,7 @@ local foods =
         sanity = 5,
         cooktime = 1,
         buildoverride = "cac_cook_pot_food",
-        -- 1x Drumstick, 1x Foliage, 1x Chicken Egg, 1x Loaf of Bread. Hunger Dish.
+        -- 1x Drumstick, 1x Foliage, 1x Chicken Egg, 1x Loaf of Bread.
     },
 
     cac_chickencroquet =
@@ -27,7 +42,7 @@ local foods =
         sanity = 33,
         cooktime = 1.5,
         buildoverride = "cac_cook_pot_food",
-        -- 1x Drumstick, 1x Flour, 1x Carrot, 1x Corn. Sanity Dish.
+        -- 1x Drumstick, 1x Flour, 1x Carrot, 1x Corn.
     },
 
     cac_chickeneggsoup =
@@ -45,7 +60,7 @@ local foods =
         cooktime = 1.2,
         potlevel = "low",
         buildoverride = "cac_cook_pot_food",
-        -- 2x Chicken Egg, 1x Spot Spice, 1x Carrot. Balanced Dish + Side Effect.
+        -- 2x Chicken Egg, 1x Spot Spice, 1x Carrot.
     },
 
     cac_chickeneggstew =
@@ -55,17 +70,15 @@ local foods =
         priority = 35,
         foodtype = "MEAT",
         perishtime = TUNING.PERISH_MED,
+        caffeinedelta = TUNING.CAFFEINE_FOOD_BONUS_SPEED,
+        caffeineduration = TUNING.FOOD_SPEED_LONG,
         health = 20,
         hunger = 37.5,
         sanity = 5,
         cooktime = 1.3,
         potlevel = "low",
         buildoverride = "cac_cook_pot_food",
-        prefabs = { "cac_speedbuff" },
-        oneatenfn = function(inst, eater)
-            -- eater:AddFoodDebuff("cac_speedbuff", "cac_speedbuff")
-        end,
-        -- 1x Drumstick, 1x Chicken Egg, 1x Spot Spice, 1x Aloe. Side Effect Dish.
+        -- 1x Drumstick, 1x Chicken Egg, 1x Spot Spice, 1x Aloe.
     },
 
     cac_chickenmayonnaise =
@@ -80,7 +93,7 @@ local foods =
         sanity = 0,
         cooktime = 2,
         buildoverride = "cac_cook_pot_food",
-        -- 2x Chicken Egg, 2x Spot Spice. -- Health Dish.
+        -- 2x Chicken Egg, 2x Spot Spice.
     },
 
     cac_chickennuggets =
@@ -96,7 +109,22 @@ local foods =
         cooktime = .5,
         potlevel = "low",
         buildoverride = "cac_cook_pot_food",
-        -- 1x Drumstick, 1x Flour, 2x Spot Spice. -- Health Dish.
+        -- 1x Drumstick, 1x Flour, 2x Spot Spice.
+    },
+
+    cac_chickenomelette =
+    {
+        test = function(cooker, names, tags) return (tags.chickenegg and tags.chickenegg >= 3) end,
+        priority = 0,
+        foodtype = "MEAT",
+        perishtime = TUNING.PERISH_MED,
+        health = 3,
+        hunger = 50,
+        sanity = 5,
+        cooktime = 0.5,
+        potlevel = "high",
+        buildoverride = "cac_cook_pot_food",
+        -- 4x Chicken Egg.
     },
 
     cac_chickenrotisserie =
@@ -114,9 +142,24 @@ local foods =
         buildoverride = "cac_cook_pot_food",
         prefabs = { "cac_hungerbuff" },
         oneatenfn = function(inst, eater)
-            -- eater:AddFoodDebuff("cac_hungerbuff", "cac_hungerbuff")
+            eater:AddDebuff("cac_hungerbuff", "cac_hungerbuff")
         end,
-        -- 1x Chicken, 1x Spot Spice, 2x Carrot. Hunger + Side Effect Dish.
+        -- 1x Chicken, 1x Spot Spice, 2x Carrot.
+    },
+
+    cac_chickentalleggs =
+    {
+        test = function(cooker, names, tags) return names.cac_chicken_egg_large and (tags.veggie and tags.veggie >= 1) end,
+        priority = 10,
+        foodtype = "MEAT",
+        perishtime = TUNING.PERISH_SLOW,
+        health = 60,
+        hunger = 150,
+        sanity = 5,
+        cooktime = 2,
+        potlevel = "high",
+        buildoverride = "cac_cook_pot_food",
+        -- 1x Chicken Egg Large, 1x Carrot, 2x Twigs.
     },
 
     cac_chickenwings =
@@ -127,7 +170,7 @@ local foods =
         foodtype = "MEAT",
         perishtime = TUNING.PERISH_FASTISH,
         temperature = TUNING.HOT_FOOD_BONUS_TEMP,
-        temperatureduration = TUNING.BUFF_FOOD_TEMP_DURATION,
+        temperatureduration = TUNING.FOOD_TEMP_LONG,
         health = -15,
         hunger = 37.5,
         sanity = 15,
@@ -136,9 +179,9 @@ local foods =
         buildoverride = "cac_cook_pot_food",
         prefabs = { "cac_damagebuff" },
         oneatenfn = function(inst, eater)
-            -- eater:AddFoodDebuff("cac_damagebuff", "cac_damagebuff")
+            eater:AddDebuff("cac_damagebuff", "cac_damagebuff")
         end,
-        -- 2x Drumstick, 1x Spot Spice, 1x Pepper. Side Effect Dish.
+        -- 2x Drumstick, 1x Spot Spice, 1x Pepper.
     },
 
     loafbread =

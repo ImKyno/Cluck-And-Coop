@@ -1,5 +1,10 @@
 local _G = GLOBAL
 
+local INIT_POSTINIT_MISC =
+{
+    "entityscript",
+}
+
 local INIT_POSTINIT_BRAINS =
 {
     "piko",
@@ -24,6 +29,15 @@ local INIT_POSTINIT_SCREENS =
     "consolescreen",
 }
 
+local INIT_POSTINIT_WIDGETS =
+{
+    "recipepopup",
+}
+
+for _, v in pairs(INIT_POSTINIT_MISC) do
+    modimport("postinit/cac_"..v..".lua")
+end
+
 for _, v in pairs(INIT_POSTINIT_BRAINS) do
     modimport("postinit/brains/"..v.."brain.lua")
 end
@@ -38,4 +52,8 @@ end
 
 for _, v in pairs(INIT_POSTINIT_SCREENS) do
     modimport("postinit/screens/"..v..".lua")
-end 
+end
+
+for _, v in pairs(INIT_POSTINIT_WIDGETS) do
+    modimport("postinit/widgets/"..v..".lua")
+end

@@ -1,5 +1,11 @@
 local WATHGRITHR = STRINGS.CHARACTERS.WATHGRITHR
 
+WATHGRITHR.ANNOUNCE_CAC_DAMAGEBUFF_START = "Rage of battle surges through me!"
+WATHGRITHR.ANNOUNCE_CAC_DAMAGEBUFF_END = "The battle-fury wanes..."
+
+WATHGRITHR.ANNOUNCE_CAC_HUNGERBUFF_START = "My body endures without feast!"
+WATHGRITHR.ANNOUNCE_CAC_HUNGERBUFF_END = "The call of hunger returns!"
+
 WATHGRITHR.DESCRIBE.CAC_CHICKEN =
 {
     GENERIC = "Tis walking meat.",
@@ -33,13 +39,16 @@ WATHGRITHR.DESCRIBE.CAC_CHICKEN_EGG_LARGE_CRACKED =
     HATCHING = "Break forth, tiny champion!",
 }
 
+WATHGRITHR.DESCRIBE.CAC_CHICKENBREAKFAST = "Bah! The eggs have been spoiled by non-meats!"
 WATHGRITHR.DESCRIBE.CAC_CHICKENBURGER = "A poultry feast trapped in bread!"
 WATHGRITHR.DESCRIBE.CAC_CHICKENCROQUET = "Slippery oil and chicken!"
 WATHGRITHR.DESCRIBE.CAC_CHICKENEGGSOUP = "A warm broth of birdly honor!"
 WATHGRITHR.DESCRIBE.CAC_CHICKENEGGSTEW = "A stew worthy of a warrior's hunger!"
 WATHGRITHR.DESCRIBE.CAC_CHICKENMAYONNAISE = "That's no food for a true warrior!"
 WATHGRITHR.DESCRIBE.CAC_CHICKENNUGGETS = "The flesh is dishonorably shaped!"
+WATHGRITHR.DESCRIBE.CAC_CHICKENOMELETTE = "A simple meal, but a göod öne."
 WATHGRITHR.DESCRIBE.CAC_CHICKENROTISSERIE = "A worthy roast, fit for a warrior's feast."
+WATHGRITHR.DESCRIBE.CAC_CHICKENTALLEGGS = "A fine warrior's breakfast!"
 WATHGRITHR.DESCRIBE.CAC_CHICKENWINGS = "Fiery wings fit for a warrior!"
 
 WATHGRITHR.DESCRIBE.FLOUR = "Not meat!"

@@ -1,5 +1,11 @@
 local WILLOW = STRINGS.CHARACTERS.WILLOW
 
+WILLOW.ANNOUNCE_CAC_DAMAGEBUFF_START = "Yeah! Let it all burn!"
+WILLOW.ANNOUNCE_CAC_DAMAGEBUFF_END = "Aw, the fire's out already?"
+
+WILLOW.ANNOUNCE_CAC_HUNGERBUFF_START = "Hey, I'm not getting hungry so fast!"
+WILLOW.ANNOUNCE_CAC_HUNGERBUFF_END = "Ugh, hunger's back already?"
+
 WILLOW.DESCRIBE.CAC_CHICKEN =
 {
     GENERIC = "It's an ugly chicken.",
@@ -33,14 +39,17 @@ WILLOW.DESCRIBE.CAC_CHICKEN_EGG_LARGE_CRACKED =
     HATCHING = "It's cracking! Do it again!",
 }
 
+WILLOW.DESCRIBE.CAC_CHICKENBREAKFAST = "Hey, there's vegetables hiding underneath!"
 WILLOW.DESCRIBE.CAC_CHICKENBURGER = "Still not on fire, but acceptable."
 WILLOW.DESCRIBE.CAC_CHICKENCROQUET = "Almost a chicken leg!"
 WILLOW.DESCRIBE.CAC_CHICKENEGGSOUP = "Warm, boring, not on fire."
 WILLOW.DESCRIBE.CAC_CHICKENEGGSTEW = "Hot stew. Still could use more fire."
 WILLOW.DESCRIBE.CAC_CHICKENMAYONNAISE = "Incredible. The eggs turned into cream."
 WILLOW.DESCRIBE.CAC_CHICKENNUGGETS = "Not on fire. Disappointing."
-WILLOW.DESCRIBE.CAC_CHICKENWINGS = "YES! Finally, food that burns back!"
+WILLOW.DESCRIBE.CAC_CHICKENOMELETTE = "Eggs and more eggs."
 WILLOW.DESCRIBE.CAC_CHICKENROTISSERIE = "Now that's a proper use of fire."
+WILLOW.DESCRIBE.CAC_CHICKENTALLEGGS = "It still has that birdy crunch to it."
+WILLOW.DESCRIBE.CAC_CHICKENWINGS = "YES! Finally, food that burns back!"
 
 WILLOW.DESCRIBE.FLOUR = "I could light it."
 WILLOW.DESCRIBE.LOAFBREAD = "It's just a silly bread."
