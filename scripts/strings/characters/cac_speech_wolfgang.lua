@@ -48,6 +48,7 @@ WOLFGANG.DESCRIBE.SPOTSPICE = "Wolfgang will cook delicious things."
 WOLFGANG.DESCRIBE.SPOTSPRIG = "Is nice little garnish."
 WOLFGANG.DESCRIBE.PEPPER = "Hehe! Is little tiny vegetable."
 WOLFGANG.DESCRIBE.PEPPER_COOKED = "Teeny vegetables smashes Wolfgang's tastebuds."
+WOLFGANG.DESCRIBE.PEPPER_SEEDS = "Is tiny seed. Will become strong food!"
 WOLFGANG.DESCRIBE.WHEAT = "Flour! Wolfgang will grind with bare hands!"
 WOLFGANG.DESCRIBE.WHEAT_COOKED = "Yammy!"
 

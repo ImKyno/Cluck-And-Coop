@@ -7,6 +7,9 @@ Assets =
     Asset("ATLAS", "images/inventoryimages/cac_inventoryimages.xml"),
     Asset("ATLAS_BUILD", "images/inventoryimages/cac_inventoryimages.xml", 256),
 
+    Asset("IMAGE", "images/recipetabimages/cac_recipetabimages.tex"),
+    Asset("ATLAS", "images/recipetabimages/cac_recipetabimages.xml"),
+
     Asset("IMAGE", "images/ingredientimages/cac_ingredientimages.tex"),
     Asset("ATLAS", "images/ingredientimages/cac_ingredientimages.xml"),
 
@@ -60,6 +63,7 @@ local CAC_ICONS =
     "mealgrinder",
     "pepper",
     "pepper_cooked",
+    "pepper_seeds",
     "spotspice",
     "spotsprig",
     "wheat",

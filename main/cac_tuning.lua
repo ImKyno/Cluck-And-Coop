@@ -1,8 +1,12 @@
 local _G       = GLOBAL
+local TECH     = _G.TECH
 local require  = _G.require
 
 -- Mod Tunings.
 TUNING.CAC_DEBUG_MODE = true -- Turn off on releases.
+
+TECH.MEALING_ONE = { LOST = 5 }
+TUNING.PROTOTYPER_TREES.MEALING = { LOST = 5 }
 
 -- Mod Configurations.
 TUNING.CAC_CHICKEN_FARM_AMOUNT = GetModConfigData("FARM_AMOUNT") or 1

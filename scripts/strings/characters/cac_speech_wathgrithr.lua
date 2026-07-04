@@ -48,6 +48,7 @@ WATHGRITHR.DESCRIBE.SPOTSPICE = "It contains the flavoring!"
 WATHGRITHR.DESCRIBE.SPOTSPRIG = "'Tis a flavoring sprig."
 WATHGRITHR.DESCRIBE.PEPPER = "Its mere presence offends me."
 WATHGRITHR.DESCRIBE.PEPPER_COOKED = "It is not worth of my consumption."
+WATHGRITHR.DESCRIBE.PEPPER_SEEDS = "These seeds shall birth fiery battle food!"
 WATHGRITHR.DESCRIBE.WHEAT = "O, glorious wheat!"
 WATHGRITHR.DESCRIBE.WHEAT_COOKED = "Not proper food for a true warrior!"
 

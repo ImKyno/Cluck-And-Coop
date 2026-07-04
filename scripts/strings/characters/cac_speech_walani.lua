@@ -48,6 +48,7 @@ WALANI.DESCRIBE.SPOTSPICE = "That should add some kick."
 WALANI.DESCRIBE.SPOTSPRIG = "Tastes sorta like... pepper?"
 WALANI.DESCRIBE.PEPPER = "They really got a kick to 'em."
 WALANI.DESCRIBE.PEPPER_COOKED = "Just the smell is making me cry."
+WALANI.DESCRIBE.PEPPER_SEEDS = "Heh, these might spice up the day."
 WALANI.DESCRIBE.WHEAT =  "I go against the grain whenever possible. Ha!"
 WALANI.DESCRIBE.WHEAT_COOKED = "Bleh, not much flavor on its own."
 

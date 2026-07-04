@@ -22,7 +22,7 @@ hamlet_compatible             = true
 icon_atlas                    = "ModiconCAC.xml"
 icon                          = "ModiconCAC.tex"
 
-local FARM_AMOUNT_LABEL       = "Chicken Farm Setpiece Amount"
+local FARM_AMOUNT_LABEL       = "Chicken Setpiece Amount"
 local FARM_AMOUNT_OPTIONS     =
 {
     {

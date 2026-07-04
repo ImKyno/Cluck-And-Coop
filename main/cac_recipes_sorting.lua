@@ -32,3 +32,4 @@ end
 
 SortAfter("cac_chickentrough", "fast_farmplot")
 SortAfter("cac_chickencoop",   "cac_chickentrough")
+SortAfter("mealgrinder",       "meatrack")

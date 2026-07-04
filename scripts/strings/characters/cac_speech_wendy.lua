@@ -48,6 +48,7 @@ WENDY.DESCRIBE.SPOTSPICE = "Just a dash."
 WENDY.DESCRIBE.SPOTSPRIG = "We ripped it from its home on the shrub."
 WENDY.DESCRIBE.PEPPER = "It looks so tiny and insignificant."
 WENDY.DESCRIBE.PEPPER_COOKED = "What can this tiny plant possibly do to fill my empty life?"
+WENDY.DESCRIBE.PEPPER_SEEDS = "Even seeds must suffer the dark soil..."
 WENDY.DESCRIBE.WHEAT = "We can grind it down into flour."
 WENDY.DESCRIBE.WHEAT_COOKED = "Toasted grains."
 

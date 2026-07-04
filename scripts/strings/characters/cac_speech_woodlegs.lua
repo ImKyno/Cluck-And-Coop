@@ -48,6 +48,7 @@ WOODLEGS.DESCRIBE.SPOTSPICE = "A pinch o' this livens any grub."
 WOODLEGS.DESCRIBE.SPOTSPRIG = "A tasty little sprig."
 WOODLEGS.DESCRIBE.PEPPER = "That'll put fire in yer belly!"
 WOODLEGS.DESCRIBE.PEPPER_COOKED = "Still packs a mighty kick."
+WOODLEGS.DESCRIBE.PEPPER_SEEDS = "Aye, seeds be treasure fer cookin'!"
 WOODLEGS.DESCRIBE.WHEAT = "Good grain fer the galley."
 WOODLEGS.DESCRIBE.WHEAT_COOKED = "Not much fer a sailor's appetite."
 

@@ -48,6 +48,7 @@ WAXWELL.DESCRIBE.SPOTSPICE = "Spicy."
 WAXWELL.DESCRIBE.SPOTSPRIG = "That will spice things up."
 WAXWELL.DESCRIBE.PEPPER = "Looks like the spicy kind."
 WAXWELL.DESCRIBE.PEPPER_COOKED = "Slighly more exiciting than the usual vegetable."
+WAXWELL.DESCRIBE.PEPPER_SEEDS = "Hmph. Gardening. How quaint."
 WAXWELL.DESCRIBE.WHEAT = "This would be more useful as flour."
 WAXWELL.DESCRIBE.WHEAT_COOKED = "Not very useful anymore, but food nonetheless."
 

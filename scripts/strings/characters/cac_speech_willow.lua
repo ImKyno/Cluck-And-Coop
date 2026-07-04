@@ -48,6 +48,7 @@ WILLOW.DESCRIBE.SPOTSPICE = "Spices... the true spice of life."
 WILLOW.DESCRIBE.SPOTSPRIG = "It's a piece of that pepper-y bush."
 WILLOW.DESCRIBE.PEPPER = "Good. These are the hot ones."
 WILLOW.DESCRIBE.PEPPER_COOKED = "First rule of vegetables: fire make it better."
+WILLOW.DESCRIBE.PEPPER_SEEDS = "Ugh, I could roast these... or burn them."
 WILLOW.DESCRIBE.WHEAT = "How on earth do you eat this?"
 WILLOW.DESCRIBE.WHEAT_COOKED = "Fire makes everything better!"
 

@@ -158,3 +158,11 @@ function DeployPlantableNoBeach(inst, pt)
 
     return ground_OK and DeployPlantableNormal(inst, pt)
 end
+
+function DeployPlantablePlantkin(inst, pt)
+    if not GetPlayer():HasTag("plantkin") then
+        return false
+    end
+
+    return DeployPlantableNormal(inst, pt)
+end

@@ -16,6 +16,7 @@ local INIT_POSTINIT_PREFABS =
     "any",
     "cookpots",
     "pig_shop_defs",
+    "plant_normal",
 }
 
 local INIT_POSTINIT_SCREENS =

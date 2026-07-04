@@ -48,6 +48,7 @@ WHEELER.DESCRIBE.SPOTSPICE = "For spicing my meals."
 WHEELER.DESCRIBE.SPOTSPRIG = "Hmm. I could make a spice with this."
 WHEELER.DESCRIBE.PEPPER = "This will spice things up."
 WHEELER.DESCRIBE.PEPPER_COOKED = "Hot pepper!"
+WHEELER.DESCRIBE.PEPPER_SEEDS = "Seeds. Hope they’re worth the trouble."
 WHEELER.DESCRIBE.WHEAT = "Wheat!"
 WHEELER.DESCRIBE.WHEAT_COOKED = "Just some cooked grains."
 

@@ -48,6 +48,7 @@ WAGSTAFF.DESCRIBE.SPOTSPICE = "A processed culinary seasoning."
 WAGSTAFF.DESCRIBE.SPOTSPRIG = "An aromatic herb with culinary applications."
 WAGSTAFF.DESCRIBE.PEPPER = "Its capsaicin concentration appears considerable."
 WAGSTAFF.DESCRIBE.PEPPER_COOKED = "Thermal processing has improved its digestibility."
+WAGSTAFF.DESCRIBE.PEPPER_SEEDS = "FASCINATING! A capsicum propagation unit!"
 WAGSTAFF.DESCRIBE.WHEAT = "An excellent source of grain."
 WAGSTAFF.DESCRIBE.WHEAT_COOKED = "Cooking has altered its structural composition."
 

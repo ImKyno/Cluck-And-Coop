@@ -4,6 +4,7 @@ local shoptypes = require("prefabs/pig_shop_defs").SHOPTYPES
 
 local PRICES    =
 {
+    TINY        = 1,
     LOW         = 3,
     MED         = 5,
     HIGH        = 10,
@@ -12,6 +13,7 @@ local PRICES    =
 }
 
 table.insert(shoptypes.pig_shop_produce, { "cac_chicken_egg_large", "oinc", PRICES.EGG  })
+table.insert(shoptypes.pig_shop_produce, { "pepper",                "oinc", PRICES.LOW  })
 
 table.insert(shoptypes.pig_shop_deli,    { "loafbread",             "oinc", PRICES.LOW  })
 table.insert(shoptypes.pig_shop_deli,    { "cac_chickenmayonnaise", "oinc", PRICES.MED  })
@@ -25,3 +27,4 @@ table.insert(shoptypes.pig_shop_deli,    { "cac_chickenwings",      "oinc", PRIC
 
 table.insert(shoptypes.pig_shop_florist, { "dug_spotbush",          "oinc", PRICES.MED  })
 table.insert(shoptypes.pig_shop_florist, { "dug_wheatplant",        "oinc", PRICES.MED  })
+table.insert(shoptypes.pig_shop_florist, { "pepper_seeds",          "oinc", PRICES.TINY })

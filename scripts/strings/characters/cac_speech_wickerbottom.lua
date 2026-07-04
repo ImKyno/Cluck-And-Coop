@@ -48,6 +48,7 @@ WICKERBOTTOM.DESCRIBE.SPOTSPICE = "Processed and ready for cooking."
 WICKERBOTTOM.DESCRIBE.SPOTSPRIG = "It passes the universal edibility test."
 WICKERBOTTOM.DESCRIBE.PEPPER = "Of the genus Capsicum, if I'm not mistaken."
 WICKERBOTTOM.DESCRIBE.PEPPER_COOKED = "I must be careful to not rub my eyes."
+WICKERBOTTOM.DESCRIBE.PEPPER_SEEDS = "Capsicum seeds. Likely to produce spicy fruit."
 WICKERBOTTOM.DESCRIBE.WHEAT = "Fresh Triticum aestivum."
 WICKERBOTTOM.DESCRIBE.WHEAT_COOKED = "Cooked Triticum aestivum."
 

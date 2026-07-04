@@ -13,6 +13,7 @@ PrefabFiles =
     "cac_chickenplantables",
     "cac_chickenspawner",
     "cac_chickentrough",
+    "cac_mealgrinder",
     "spotbush",
     "wheatplant",
 }

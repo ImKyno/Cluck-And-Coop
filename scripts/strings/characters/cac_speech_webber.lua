@@ -48,6 +48,7 @@ WEBBER.DESCRIBE.SPOTSPICE = "We ground it all up."
 WEBBER.DESCRIBE.SPOTSPRIG = "It doesn't taste very good on its own."
 WEBBER.DESCRIBE.PEPPER = "It's so small and cute!"
 WEBBER.DESCRIBE.PEPPER_COOKED = "We bet it's spicy."
+WEBBER.DESCRIBE.PEPPER_SEEDS = "We could grow spicy crunchies!"
 WEBBER.DESCRIBE.WHEAT = "If only We were back at the mill."
 WEBBER.DESCRIBE.WHEAT_COOKED = "Not very tasty."
 

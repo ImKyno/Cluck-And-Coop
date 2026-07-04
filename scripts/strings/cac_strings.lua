@@ -1,3 +1,5 @@
+STRINGS.TABS.MEALING = "Basic Ingredients"
+
 STRINGS.ACTIONS.CAC_FEED = "Feed"
 STRINGS.ACTIONS.CAC_REFILL = "Refill"
 
@@ -74,11 +76,16 @@ STRINGS.NAMES.CAC_CHICKENWINGS = "Hot Chicken Wings"
 
 -- These are not using "cac_" in case I need them in a future mod or something.
 STRINGS.NAMES.FLOUR = "Flour"
-STRINGS.NAMES.LOAFBREAD = "Loaf of Bread"
+STRINGS.RECIPE_DESC.FLOUR = "Refined powder for cooking."
+
 STRINGS.NAMES.SPOTSPICE = "Spot Spice"
+STRINGS.RECIPE_DESC.SPOTSPICE = "One teaspoon of delicious spice."
+
+STRINGS.NAMES.LOAFBREAD = "Loaf of Bread"
 STRINGS.NAMES.SPOTSPRIG = "Spotty Sprig"
 STRINGS.NAMES.PEPPER = "Pepper"
 STRINGS.NAMES.PEPPER_COOKED = "Roasted Pepper"
+STRINGS.NAMES.PEPPER_SEEDS = "Pepper Seeds"
 STRINGS.NAMES.WHEAT = "Wheat"
 STRINGS.NAMES.WHEAT_COOKED = "Toasted Wheat"
 
@@ -89,3 +96,4 @@ STRINGS.NAMES.DUG_SPOTBUSH = "Spotty Shrub"
 STRINGS.NAMES.SPOTBUSH = "Spotty Shrub"
 
 STRINGS.NAMES.MEALGRINDER = "Mealing Stone"
+STRINGS.RECIPE_DESC.MEALGRINDER = "Grind basic cooking ingredients."

@@ -48,6 +48,7 @@ WOODIE.DESCRIBE.SPOTSPICE = "You only need a pinch to get the flavour."
 WOODIE.DESCRIBE.SPOTSPRIG = "It makes my fingers smell like pepper."
 WOODIE.DESCRIBE.PEPPER = "Funny looking vegetable."
 WOODIE.DESCRIBE.PEPPER_COOKED = "Pretty tiny but it packs a punch, eh?"
+WOODIE.DESCRIBE.PEPPER_SEEDS = "Looks like something that might grow alright."
 WOODIE.DESCRIBE.WHEAT = "Such a fancy shade of gold."
 WOODIE.DESCRIBE.WHEAT_COOKED = "At least it's edible."
 

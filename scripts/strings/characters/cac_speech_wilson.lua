@@ -48,6 +48,7 @@ WILSON.DESCRIBE.SPOTSPICE = "Flavorful."
 WILSON.DESCRIBE.SPOTSPRIG = "I could grind it up to make a spice."
 WILSON.DESCRIBE.PEPPER = "Nice and spicy."
 WILSON.DESCRIBE.PEPPER_COOKED = "It was already hot to begin with."
+WILSON.DESCRIBE.PEPPER_SEEDS = "These seeds look promising!"
 WILSON.DESCRIBE.WHEAT = "It looks a bit grainy."
 WILSON.DESCRIBE.WHEAT_COOKED = "It looks a bit grainy."
 

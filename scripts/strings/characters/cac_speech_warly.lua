@@ -48,6 +48,7 @@ WARLY.DESCRIBE.SPOTSPICE = "Spices, finally!"
 WARLY.DESCRIBE.SPOTSPRIG = "You'll be a nice spice!"
 WARLY.DESCRIBE.PEPPER = "Finally! I can make my famous hot sauce."
 WARLY.DESCRIBE.PEPPER_COOKED = "The roasting really brings out the flavors."
+WARLY.DESCRIBE.PEPPER_SEEDS = "Ahhh, potential for culinary brilliance!"
 WARLY.DESCRIBE.WHEAT = "Could use this to make flour."
 WARLY.DESCRIBE.WHEAT_COOKED = "Toasted."
 
