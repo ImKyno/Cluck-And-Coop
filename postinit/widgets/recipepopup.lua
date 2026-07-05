@@ -18,9 +18,7 @@ AddClassPostConstruct("widgets/recipepopup", function(self)
             return
         end
 
-        if builder.current_prototyper and builder.current_prototyper.components.prototyper
-        and builder.current_prototyper:HasTag("mealgrinder")
-        and self.recipe.tab == RECIPETABS.MEALING then
+        if self.recipe.tab == RECIPETABS.MEALING then
             if self.button and self.button.shown then
                 self.button:SetText(STRINGS.UI.CRAFTING.MEALING)
             end
