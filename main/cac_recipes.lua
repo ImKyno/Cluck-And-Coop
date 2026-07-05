@@ -1,6 +1,7 @@
 local _G                = GLOBAL
 local resolvefilepath   = _G.resolvefilepath
 local Recipe            = _G.Recipe
+local GetRecipe         = _G.GetRecipe
 local GetAllRecipes     = _G.GetAllRecipes
 local DeconstructRecipe = _G.DeconstructRecipe
 local Ingredient        = _G.Ingredient
@@ -70,16 +71,19 @@ AddRecipe("cac_chickencoop", {Ingredient("cac_chicken", 3, ModAtlas), Ingredient
 RECIPETABS.FARM, TECH.SCIENCE_TWO, nil, "cac_chickencoop_placer", 3, false, nil, "cac_chickencoop.tex")
 
 -- Reign of Giants.
-AddRecipe("mealgrinder", {Ingredient("marble", 3), Ingredient("flint", 3)},
+local MEALGRINDER_ROG = AddRecipe("mealgrinder", {Ingredient("marble", 3), Ingredient("flint", 3)},
 RECIPETABS.FARM, TECH.SCIENCE_TWO, ROG, "mealgrinder_placer", 2, false, nil, "mealgrinder.tex")
+MEALGRINDER_ROG.sortkey = GetRecipe("meatrack").sortkey + 0.01
 
 -- Shipwrecked.
-AddRecipe("mealgrinder", {Ingredient("limestone", 3), Ingredient("flint", 3)},
+local MEALGRINDER_SW = AddRecipe("mealgrinder", {Ingredient("limestone", 3), Ingredient("flint", 3)},
 RECIPETABS.FARM, TECH.SCIENCE_TWO, SW, "mealgrinder_placer", 2, false, nil, "mealgrinder.tex")
+MEALGRINDER_SW.sortkey = GetRecipe("meatrack").sortkey + 0.01
 
 -- Hamlet.
-AddRecipe("mealgrinder", {Ingredient("cutstone", 3), Ingredient("flint", 3)},
+local MEALGRINDER_HAM = AddRecipe("mealgrinder", {Ingredient("cutstone", 3), Ingredient("flint", 3)},
 RECIPETABS.FARM, TECH.SCIENCE_TWO, HAM, "mealgrinder_placer", 2, false, nil, "mealgrinder.tex")
+MEALGRINDER_HAM.sortkey = GetRecipe("meatrack").sortkey + 0.01
 
 AddRecipe("flour", {Ingredient("wheat", 3, ModAtlas)},
 RECIPETABS.MEALING, TECH.MEALING_ONE, nil, nil, nil, true, 2, "flour.tex")

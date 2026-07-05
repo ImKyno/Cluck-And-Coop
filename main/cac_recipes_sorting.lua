@@ -1,35 +1,35 @@
-local _G           = GLOBAL
-local GetRecipe    = _G.GetRecipe
-local SORT_EPSILON = 0.01
+local _G            = GLOBAL
+local GetRecipe     = _G.GetRecipe
+local GetAllRecipes = _G.GetAllRecipes
+local SORT_EPSILON  = 0.01
 
-local function SortAfter(recipe, target)
-    if type(recipe) == "string" then
-        recipe = GetRecipe(recipe)
+local function SortAfter(recipe_name, target_name)
+    local target = GetRecipe(target_name)
+
+    if target == nil then
+        return
     end
 
-    if type(target) == "string" then
-        target = GetRecipe(target)
-    end
-
-    if recipe ~= nil and target ~= nil then
-        recipe.sortkey = target.sortkey + SORT_EPSILON
+    for _, recipe in pairs(GetAllRecipes()) do
+        if recipe.name == recipe_name then
+            recipe.sortkey = target.sortkey + SORT_EPSILON
+        end
     end
 end
 
 local function SortBefore(recipe, target)
-    if type(recipe) == "string" then
-        recipe = GetRecipe(recipe)
+    local target = GetRecipe(target_name)
+
+    if target == nil then
+        return
     end
 
-    if type(target) == "string" then
-        target = GetRecipe(target)
-    end
-
-    if recipe ~= nil and target ~= nil then
-        recipe.sortkey = target.sortkey - SORT_EPSILON
+    for _, recipe in pairs(GetAllRecipes()) do
+        if recipe.name == recipe_name then
+            recipe.sortkey = target.sortkey + SORT_EPSILON
+        end
     end
 end
 
 SortAfter("cac_chickentrough", "fast_farmplot")
 SortAfter("cac_chickencoop",   "cac_chickentrough")
-SortAfter("mealgrinder",       "meatrack")

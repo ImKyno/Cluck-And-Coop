@@ -1,4 +1,6 @@
-local _G = GLOBAL
+local _G         = GLOBAL
+local STRINGS    = _G.STRINGS
+local RECIPETABS = _G.RECIPETABS
 
 AddClassPostConstruct("widgets/recipepopup", function(self)
     local _Refresh = self.Refresh
@@ -17,9 +19,10 @@ AddClassPostConstruct("widgets/recipepopup", function(self)
         end
 
         if builder.current_prototyper and builder.current_prototyper.components.prototyper
-        and builder.current_prototyper:HasTag("mealgrinder") then
+        and builder.current_prototyper:HasTag("mealgrinder")
+        and self.recipe.tab == RECIPETABS.MEALING then
             if self.button and self.button.shown then
-                self.button:SetText(_G.STRINGS.UI.CRAFTING.MEALING)
+                self.button:SetText(STRINGS.UI.CRAFTING.MEALING)
             end
 
             if self.teaser and self.teaser.shown and _G.TheInput:ControllerAttached() then
