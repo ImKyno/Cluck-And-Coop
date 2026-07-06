@@ -1,5 +1,5 @@
 name                          = "Cluck And Coop"
-version                       = "1.0-A"
+version                       = "1.1-A"
 
 description                   =
 [[
